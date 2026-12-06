@@ -9,6 +9,7 @@ geforce-rtx-2060-super-8gb,GeForce RTX 2060 SUPER,8,Turing,2176,1650,256,14000,5
 geforce-rtx-3050-6gb,GeForce RTX 3050,6,Ampere,2304,1492,96,14000,300,174,1,1,arch_eff Ampere=1.0; specs transcribed earlier
 geforce-rtx-3050-8gb,GeForce RTX 3050,8,Ampere,2560,1792,128,14000,450,198,1,1,specs from morele listing 13132749; arch_eff Ampere=1.0; 5 offers across 1 store(s)
 geforce-rtx-3060-12gb,GeForce RTX 3060,12,Ampere,3584,1867,192,15000,650,200,1,1,arch_eff Ampere=1.0; specs transcribed earlier
+geforce-rtx-3060-8gb,GeForce RTX 3060,8,Ampere,3584,1807,128,15000,550,198,1,1,specs from morele listing 13056910; arch_eff Ampere=1.0; 1 offers across 1 store(s)
 geforce-rtx-3060-ti-8gb,GeForce RTX 3060 Ti,8,Ampere,4864,1665,256,19000,750,242,1,1,specs from morele listing 13181667; arch_eff Ampere=1.0; 1 offers across 1 store(s)
 geforce-rtx-3070-8gb,GeForce RTX 3070,8,Ampere,5888,1725,256,14000,650,270,1,1,specs from morele listing 12812968; arch_eff Ampere=1.0; 2 offers across 1 store(s)
 geforce-rtx-3070-ti-8gb,GeForce RTX 3070 Ti,8,Ampere,6144,1770,384,19000,750,304,1,1,specs from morele listing 5948149; arch_eff Ampere=1.0; 2 offers across 1 store(s)
