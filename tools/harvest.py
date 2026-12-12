@@ -40,6 +40,7 @@ from pathlib import Path
 UA = "Komper/0.1 (+https://komper-git.pages.dev/metodologia/)"
 CATEGORY = "https://www.morele.net/kategoria/karty-graficzne-12/"
 XKOM_CATEGORY = "https://www.x-kom.pl/g-5/c/345-karty-graficzne.html"
+SFERIS_CATEGORY = "https://www.sferis.pl/karty-graficzne-2889"
 LD = re.compile(r'<script[^>]*type="application/ld\+json"[^>]*>(.*?)</script>', re.S)
 
 CHIP = re.compile(
@@ -48,7 +49,9 @@ CHIP = re.compile(
     r"|Arc [AB]\d{3})\b",
     re.I,
 )
-VRAM = re.compile(r"\b(\d{1,2})\s?GB\b", re.I)
+# sferis writes memory as "12G" where morele writes "12GB"; "GB?" accepts
+# both while still refusing "4GD6" or "128BIT".
+VRAM = re.compile(r"\b(\d{1,2})\s?GB?D?\b", re.I)
 
 # Polish attribute names -> our columns
 SPEC_MAP = {
@@ -217,6 +220,55 @@ def sweep(page: int) -> list[dict]:
     return out
 
 
+def sweep_sferis(pages: int = 5, delay: float = 0.0) -> list[dict]:
+    """sferis publishes the category as schema.org ItemList, like morele does.
+
+    Pagination is ?p=N and it genuinely works; ?page=N returns page one, which is
+    the same trap morele has. The whole GPU catalogue is four pages of 30.
+    """
+    out: list[dict] = []
+    seen: set[str] = set()
+
+    for page in range(1, pages + 1):
+        url = SFERIS_CATEGORY if page == 1 else f"{SFERIS_CATEGORY}?p={page}"
+        html = fetch(url)
+        before = len(out)
+        for block in ld_blocks(html):
+            if block.get("@type") != "ItemList":
+                continue
+            for element in block.get("itemListElement") or []:
+                item = element.get("item") or {}
+                link = item.get("url")
+                if not link or link in seen:
+                    continue
+                name = item.get("name") or ""
+                chip_match, vram_match = CHIP.search(name), VRAM.search(name)
+                if not chip_match:
+                    continue
+                offer = item.get("offers") or {}
+                if isinstance(offer, list):
+                    offer = offer[0] if offer else {}
+                seen.add(link)
+                out.append(
+                    {
+                        "store": "sferis",
+                        "url": link,
+                        "name": name,
+                        "chip": normalise_chip(chip_match.group(1)),
+                        "vram_gb": int(vram_match.group(1)) if vram_match else None,
+                        "price_pln": number(offer.get("price")),
+                        "currency": offer.get("priceCurrency") or "PLN",
+                        "in_stock": "instock" in str(offer.get("availability", "")).lower(),
+                        "is_outlet": False,
+                    }
+                )
+        if len(out) == before:
+            break
+        if page < pages:
+            time.sleep(delay)
+    return out
+
+
 def sweep_xkom(pages: int = 3, delay: float = 0.0) -> list[dict]:
     """x-kom renders product tiles into window.__INITIAL_STATE__.
 
@@ -354,6 +406,7 @@ def main() -> int:
     ap.add_argument("--pages", type=int, default=17)
     ap.add_argument("--details", type=int, default=14)
     ap.add_argument("--xkom-pages", type=int, default=4)
+    ap.add_argument("--sferis-pages", type=int, default=5)
     ap.add_argument("--delay", type=float, default=4.0)
     ap.add_argument("--data", default="data")
     args = ap.parse_args()
@@ -384,6 +437,15 @@ def main() -> int:
     # A store failing must not take the other one down with it: a WAF block on
     # one shop should still publish the other shop's prices.
     failed_stores: list[str] = []
+    try:
+        sferis = sweep_sferis(args.sferis_pages, args.delay)
+        print(f"sferis: {len(sferis)} gpu listings")
+        listings += sferis
+    except Exception as exc:  # noqa: BLE001
+        print(f"sferis FAILED: {type(exc).__name__}: {exc}", file=sys.stderr)
+        failed_stores.append("sferis")
+    time.sleep(args.delay)
+
     try:
         xkom = sweep_xkom(args.xkom_pages, args.delay)
         print(f"x-kom: {len(xkom)} gpu listings over {args.xkom_pages} page(s)")
