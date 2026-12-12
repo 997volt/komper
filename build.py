@@ -97,7 +97,7 @@ def load_chips() -> list[dict]:
     return rows
 
 
-def load_listings() -> tuple[list[dict], datetime, bool]:
+def load_listings() -> tuple[list[dict], datetime, bool, list[str]]:
     blob = json.loads((ROOT / "data" / "prices.json").read_text())
     scraped = datetime.fromisoformat(blob["scraped_at"])
     age = datetime.now(timezone.utc) - scraped
@@ -108,7 +108,7 @@ def load_listings() -> tuple[list[dict], datetime, bool]:
             "visible warning beats a broken deploy.",
             file=sys.stderr,
         )
-    return blob["records"], scraped, age > MAX_AGE
+    return blob["records"], scraped, age > MAX_AGE, blob.get("failed_stores") or []
 
 
 def proxy(chip: dict) -> float:
@@ -172,7 +172,7 @@ def money(value: float | None) -> str:
 
 def main() -> int:
     chips = load_chips()
-    listings, scraped, stale = load_listings()
+    listings, scraped, stale, failed_stores = load_listings()
 
     ranked_raw = [c for c in chips if c["complete"]]
     top = max(proxy(c) for c in ranked_raw) if ranked_raw else 1.0
@@ -261,6 +261,7 @@ def main() -> int:
         "min_vram": MIN_VRAM_GB,
         "site": SITE,
         "stale": stale,
+        "failed_stores": failed_stores,
         "compute_exp": COMPUTE_EXP,
         "bandwidth_exp": BANDWIDTH_EXP,
     }

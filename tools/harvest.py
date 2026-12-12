@@ -362,7 +362,13 @@ def main() -> int:
     listings: list[dict] = []
     seen_urls: set[str] = set()
     for page in range(1, args.pages + 1):
-        got = sweep(page)
+        try:
+            got = sweep(page)
+        except Exception as exc:  # noqa: BLE001
+            print(f"morele page {page} FAILED: {type(exc).__name__}: {exc}", file=sys.stderr)
+            if not listings:
+                raise
+            break
         fresh = [r for r in got if r.get("url") and r["url"] not in seen_urls]
         print(f"morele page {page}: {len(got)} gpu listings, {len(fresh)} new")
         # morele wraps around past the last page, so an empty page is not the
@@ -375,9 +381,16 @@ def main() -> int:
         if page < args.pages:
             time.sleep(args.delay)
 
-    xkom = sweep_xkom(args.xkom_pages, args.delay)
-    print(f"x-kom: {len(xkom)} gpu listings over {args.xkom_pages} page(s)")
-    listings += xkom
+    # A store failing must not take the other one down with it: a WAF block on
+    # one shop should still publish the other shop's prices.
+    failed_stores: list[str] = []
+    try:
+        xkom = sweep_xkom(args.xkom_pages, args.delay)
+        print(f"x-kom: {len(xkom)} gpu listings over {args.xkom_pages} page(s)")
+        listings += xkom
+    except Exception as exc:  # noqa: BLE001 - any store failure is informational
+        print(f"x-kom FAILED: {type(exc).__name__}: {exc}", file=sys.stderr)
+        failed_stores.append("x-kom")
     time.sleep(args.delay)
 
     # the category page renders one server-side ItemList and paginates client-side,
@@ -467,7 +480,8 @@ def main() -> int:
     scraped_at = datetime.now(timezone.utc).isoformat(timespec="seconds")
     (data / "prices.json").write_text(
         json.dumps(
-            {"scraped_at": scraped_at, "records": listings},
+            {"scraped_at": scraped_at, "records": listings,
+             "failed_stores": failed_stores},
             indent=2,
             ensure_ascii=False,
         )

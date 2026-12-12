@@ -20,6 +20,14 @@
   <nav><a href="/metodologia/">metodologia</a></nav>
 </header>
 <main>
+{% if failed_stores %}
+<div class="notice">
+  <strong>Brak danych z: {{ failed_stores|join(", ") }}.</strong>
+  Sklep odrzucił żądania w tym przebiegu, więc ceny pochodzą tylko z pozostałych.
+  To może podnieść najniższą cenę bez żadnej realnej podwyżki — sprawdź w sklepie,
+  zanim uznasz różnicę za zmianę rynku.
+</div>
+{% endif %}
 {% if stale %}
 <div class="notice stale">
   <strong>Dane mogą być nieaktualne.</strong> Ceny pochodzą z {{ scraped }}
