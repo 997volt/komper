@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-24T11:28:45+00:00",
+  "scraped_at": "2026-12-25T10:35:06+00:00",
   "records": [
     {
       "store": "morele",
@@ -25,7 +25,7 @@
       "name": "Karta graficzna ASRock Radeon RX 9070 Challenger 16GB GDDR6 (RX9070 CL 16G)",
       "chip": "Radeon RX 9070",
       "vram_gb": 16,
-      "price_pln": 4891.99,
+      "price_pln": 4885.99,
       "currency": "PLN"
     },
     {
@@ -111,15 +111,6 @@
     },
     {
       "store": "morele",
-      "url": "https://www.morele.net/karta-graficzna-msi-geforce-rtx-5060-ti-ventus-2x-oc-plus-16gb-gddr7-dlss4-14848093/",
-      "name": "Karta graficzna MSI GeForce RTX 5060 Ti Ventus 2X OC Plus 16GB GDDR7 DLSS4",
-      "chip": "GeForce RTX 5060 Ti",
-      "vram_gb": 16,
-      "price_pln": 4601.96,
-      "currency": "PLN"
-    },
-    {
-      "store": "morele",
       "url": "https://www.morele.net/karta-graficzna-msi-geforce-rtx-5070-ventus-2x-oc-12gb-gddr7-dlss4-14734500/",
       "name": "Karta graficzna MSI GeForce RTX 5070 Ventus 2X OC 12GB GDDR7 DLSS4",
       "chip": "GeForce RTX 5070",
@@ -138,11 +129,11 @@
     },
     {
       "store": "morele",
-      "url": "https://www.morele.net/karta-graficzna-gigabyte-geforce-rtx-5070-gaming-oc-12gb-gddr7-dlss4-gv-n5070gaming-oc-12gd-14485482/",
-      "name": "Karta graficzna Gigabyte GeForce RTX 5070 Gaming OC 12GB GDDR7 DLSS4 (GV-N5070GAMING OC-12GD)",
-      "chip": "GeForce RTX 5070",
-      "vram_gb": 12,
-      "price_pln": 4799.0,
+      "url": "https://www.morele.net/karta-graficzna-msi-geforce-rtx-5060-ti-ventus-2x-oc-plus-16gb-gddr7-dlss4-14848093/",
+      "name": "Karta graficzna MSI GeForce RTX 5060 Ti Ventus 2X OC Plus 16GB GDDR7 DLSS4",
+      "chip": "GeForce RTX 5060 Ti",
+      "vram_gb": 16,
+      "price_pln": 4591.91,
       "currency": "PLN"
     },
     {
@@ -156,11 +147,20 @@
     },
     {
       "store": "morele",
+      "url": "https://www.morele.net/karta-graficzna-gigabyte-geforce-rtx-5070-gaming-oc-12gb-gddr7-dlss4-gv-n5070gaming-oc-12gd-14485482/",
+      "name": "Karta graficzna Gigabyte GeForce RTX 5070 Gaming OC 12GB GDDR7 DLSS4 (GV-N5070GAMING OC-12GD)",
+      "chip": "GeForce RTX 5070",
+      "vram_gb": 12,
+      "price_pln": 4799.0,
+      "currency": "PLN"
+    },
+    {
+      "store": "morele",
       "url": "https://www.morele.net/karta-graficzna-msi-geforce-rtx-5070-ti-gaming-trio-oc-16gb-gddr7-dlss4-14980126/",
       "name": "Karta graficzna MSI GeForce RTX 5070 Ti Gaming Trio OC 16GB GDDR7 DLSS4",
       "chip": "GeForce RTX 5070 Ti",
       "vram_gb": 16,
-      "price_pln": 7265.0,
+      "price_pln": 7667.68,
       "currency": "PLN"
     },
     {
@@ -210,20 +210,20 @@
     },
     {
       "store": "morele",
-      "url": "https://www.morele.net/karta-graficzna-sapphire-pulse-radeon-rx-9070-xt-16gb-gddr6-11348-03-20g-14732579/",
-      "name": "Karta graficzna Sapphire Pulse Radeon RX 9070 XT 16GB GDDR6 (11348-03-20G)",
-      "chip": "Radeon RX 9070 XT",
-      "vram_gb": 16,
-      "price_pln": 5325.7,
-      "currency": "PLN"
-    },
-    {
-      "store": "morele",
       "url": "https://www.morele.net/karta-graficzna-gigabyte-geforce-rtx-5060-windforce-max-oc-v2-8gb-gddr7-gv-n5060wf2max-ocv2-8gd-600229553/",
       "name": "Karta graficzna Gigabyte GeForce RTX 5060 Windforce MAX OC V2 8GB GDDR7 (GV-N5060WF2MAX OCV2-8GD)",
       "chip": "GeForce RTX 5060",
       "vram_gb": 8,
       "price_pln": 2497.69,
+      "currency": "PLN"
+    },
+    {
+      "store": "morele",
+      "url": "https://www.morele.net/karta-graficzna-sapphire-pulse-radeon-rx-9070-xt-16gb-gddr6-11348-03-20g-14732579/",
+      "name": "Karta graficzna Sapphire Pulse Radeon RX 9070 XT 16GB GDDR6 (11348-03-20G)",
+      "chip": "Radeon RX 9070 XT",
+      "vram_gb": 16,
+      "price_pln": 5325.7,
       "currency": "PLN"
     },
     {
@@ -255,47 +255,20 @@
     },
     {
       "store": "morele",
+      "url": "https://www.morele.net/karta-graficzna-xfx-mercury-radeon-rx-9070-xt-oc-gaming-rgb-16gb-gddr6-rx-97trgbbb9-14771925/",
+      "name": "Karta graficzna XFX Mercury Radeon RX 9070 XT OC Gaming RGB 16GB GDDR6 (RX-97TRGBBB9)",
+      "chip": "Radeon RX 9070 XT",
+      "vram_gb": 16,
+      "price_pln": 5516.99,
+      "currency": "PLN"
+    },
+    {
+      "store": "morele",
       "url": "https://www.morele.net/karta-graficzna-gigabyte-geforce-rtx-3050-windforce-oc-v2-8gb-gddr6-gv-n3050wf2ocv2-8gd-13132749/",
       "name": "Karta graficzna Gigabyte GeForce RTX 3050 Windforce OC V2 8GB GDDR6 (GV-N3050WF2OCV2-8GD)",
       "chip": "GeForce RTX 3050",
       "vram_gb": 8,
       "price_pln": 1659.0,
-      "currency": "PLN"
-    },
-    {
-      "store": "morele",
-      "url": "https://www.morele.net/karta-graficzna-pny-geforce-rtx-5070-ti-triple-fan-16gb-gddr7-dlss4-vcg5070t16tfxpb1-15233931/",
-      "name": "Karta graficzna PNY GeForce RTX 5070 Ti Triple Fan 16GB GDDR7 DLSS4 (VCG5070T16TFXPB1)",
-      "chip": "GeForce RTX 5070 Ti",
-      "vram_gb": 16,
-      "price_pln": 7361.33,
-      "currency": "PLN"
-    },
-    {
-      "store": "morele",
-      "url": "https://www.morele.net/karta-graficzna-xfx-mercury-radeon-rx-9070-xt-oc-gaming-rgb-16gb-gddr6-rx-97trgbbb9-14771925/",
-      "name": "Karta graficzna XFX Mercury Radeon RX 9070 XT OC Gaming RGB 16GB GDDR6 (RX-97TRGBBB9)",
-      "chip": "Radeon RX 9070 XT",
-      "vram_gb": 16,
-      "price_pln": 5524.99,
-      "currency": "PLN"
-    },
-    {
-      "store": "morele",
-      "url": "https://www.morele.net/karta-graficzna-msi-geforce-rtx-5080-ventus-3x-oc-black-16gb-gddr7-dlss4-600361240/",
-      "name": "Karta graficzna MSI GeForce RTX 5080 Ventus 3X OC Black 16GB GDDR7 DLSS4",
-      "chip": "GeForce RTX 5080",
-      "vram_gb": 16,
-      "price_pln": 9299.0,
-      "currency": "PLN"
-    },
-    {
-      "store": "morele",
-      "url": "https://www.morele.net/karta-graficzna-xfx-speedster-swft-210-radeon-rx-7600-8gb-gddr6-rx-76pswftfy-12967121/",
-      "name": "Karta graficzna XFX Speedster SWFT 210 Radeon RX 7600 8GB GDDR6 (RX-76PSWFTFY)",
-      "chip": "Radeon RX 7600",
-      "vram_gb": 8,
-      "price_pln": 2098.99,
       "currency": "PLN"
     },
     {
@@ -309,11 +282,20 @@
     },
     {
       "store": "morele",
-      "url": "https://www.morele.net/karta-graficzna-pny-geforce-rtx-5070-ti-triple-fan-overclocked-16gb-gddr7-dlss4-vcg5070t16tfxpb1-o-14481848/",
-      "name": "Karta graficzna PNY GeForce RTX 5070 Ti Triple Fan Overclocked 16GB GDDR7 DLSS4 (VCG5070T16TFXPB1-O)",
-      "chip": "GeForce RTX 5070 Ti",
+      "url": "https://www.morele.net/karta-graficzna-xfx-speedster-swft-210-radeon-rx-7600-8gb-gddr6-rx-76pswftfy-12967121/",
+      "name": "Karta graficzna XFX Speedster SWFT 210 Radeon RX 7600 8GB GDDR6 (RX-76PSWFTFY)",
+      "chip": "Radeon RX 7600",
+      "vram_gb": 8,
+      "price_pln": 2099.99,
+      "currency": "PLN"
+    },
+    {
+      "store": "morele",
+      "url": "https://www.morele.net/karta-graficzna-msi-geforce-rtx-5080-ventus-3x-oc-black-16gb-gddr7-dlss4-600361240/",
+      "name": "Karta graficzna MSI GeForce RTX 5080 Ventus 3X OC Black 16GB GDDR7 DLSS4",
+      "chip": "GeForce RTX 5080",
       "vram_gb": 16,
-      "price_pln": 7405.94,
+      "price_pln": 9299.0,
       "currency": "PLN"
     },
     {
@@ -322,16 +304,16 @@
       "name": "Karta graficzna Gigabyte GeForce RTX 3050 Windforce OC V2 6GB GDDR6 (GV-N3050WF2OCV2-6GD)",
       "chip": "GeForce RTX 3050",
       "vram_gb": 6,
-      "price_pln": 1328.53,
+      "price_pln": 1459.0,
       "currency": "PLN"
     },
     {
       "store": "morele",
-      "url": "https://www.morele.net/karta-graficzna-gigabyte-geforce-rtx-5070-ti-gaming-oc-16gb-gddr7-dlss4-gv-n507tgaming-oc-16gd-14485809/",
-      "name": "Karta graficzna Gigabyte GeForce RTX 5070 Ti Gaming OC 16GB GDDR7 DLSS4 (GV-N507TGAMING OC-16GD)",
+      "url": "https://www.morele.net/karta-graficzna-pny-geforce-rtx-5070-ti-triple-fan-16gb-gddr7-dlss4-vcg5070t16tfxpb1-15233931/",
+      "name": "Karta graficzna PNY GeForce RTX 5070 Ti Triple Fan 16GB GDDR7 DLSS4 (VCG5070T16TFXPB1)",
       "chip": "GeForce RTX 5070 Ti",
       "vram_gb": 16,
-      "price_pln": 8679.45,
+      "price_pln": 7361.33,
       "currency": "PLN"
     },
     {
@@ -345,38 +327,11 @@
     },
     {
       "store": "morele",
-      "url": "https://www.morele.net/karta-graficzna-xfx-mercury-radeon-rx-9070-xt-oc-white-gaming-rgb-16gb-gddr6-rx-97trgbbw9-14771902/",
-      "name": "Karta graficzna XFX Mercury Radeon RX 9070 XT OC White Gaming RGB 16GB GDDR6 (RX-97TRGBBW9)",
-      "chip": "Radeon RX 9070 XT",
+      "url": "https://www.morele.net/karta-graficzna-gigabyte-geforce-rtx-5070-ti-gaming-oc-16gb-gddr7-dlss4-gv-n507tgaming-oc-16gd-14485809/",
+      "name": "Karta graficzna Gigabyte GeForce RTX 5070 Ti Gaming OC 16GB GDDR7 DLSS4 (GV-N507TGAMING OC-16GD)",
+      "chip": "GeForce RTX 5070 Ti",
       "vram_gb": 16,
-      "price_pln": 5515.99,
-      "currency": "PLN"
-    },
-    {
-      "store": "morele",
-      "url": "https://www.morele.net/karta-graficzna-palit-geforce-rtx-5060-ti-dual-8gb-gddr7-dlss4-ne7506t019p1-gb2062d-14848083/",
-      "name": "Karta graficzna Palit GeForce RTX 5060 Ti Dual 8GB GDDR7 DLSS4 (NE7506T019P1-GB2062D)",
-      "chip": "GeForce RTX 5060 Ti",
-      "vram_gb": 8,
-      "price_pln": 2907.75,
-      "currency": "PLN"
-    },
-    {
-      "store": "morele",
-      "url": "https://www.morele.net/karta-graficzna-gigabyte-geforce-rtx-5070-eagle-oc-ice-sff-12gb-gddr7-dlss4-gv-n5070eagleoc-ice-12gd-14485388/",
-      "name": "Karta graficzna Gigabyte GeForce RTX 5070 Eagle OC ICE SFF 12GB GDDR7 DLSS4 (GV-N5070EAGLEOC ICE-12GD)",
-      "chip": "GeForce RTX 5070",
-      "vram_gb": 12,
-      "price_pln": 5324.99,
-      "currency": "PLN"
-    },
-    {
-      "store": "morele",
-      "url": "https://www.morele.net/karta-graficzna-asrock-radeon-rx-9070-xt-challenger-16gb-gddr6-rx9070xt-cl-16g-15611695/",
-      "name": "Karta graficzna ASRock Radeon RX 9070 XT Challenger 16GB GDDR6 (RX9070XT CL 16G)",
-      "chip": "Radeon RX 9070 XT",
-      "vram_gb": 16,
-      "price_pln": 5095.66,
+      "price_pln": 8679.45,
       "currency": "PLN"
     },
     {
@@ -390,11 +345,47 @@
     },
     {
       "store": "morele",
-      "url": "https://www.morele.net/karta-graficzna-msi-geforce-rtx-5060-gaming-oc-8gb-gddr7-dlss4-15160390/",
-      "name": "Karta graficzna MSI GeForce RTX 5060 Gaming OC 8GB GDDR7 DLSS4",
-      "chip": "GeForce RTX 5060",
+      "url": "https://www.morele.net/karta-graficzna-asrock-radeon-rx-9070-xt-challenger-16gb-gddr6-rx9070xt-cl-16g-15611695/",
+      "name": "Karta graficzna ASRock Radeon RX 9070 XT Challenger 16GB GDDR6 (RX9070XT CL 16G)",
+      "chip": "Radeon RX 9070 XT",
+      "vram_gb": 16,
+      "price_pln": 5095.66,
+      "currency": "PLN"
+    },
+    {
+      "store": "morele",
+      "url": "https://www.morele.net/karta-graficzna-xfx-mercury-radeon-rx-9070-xt-oc-white-gaming-rgb-16gb-gddr6-rx-97trgbbw9-14771902/",
+      "name": "Karta graficzna XFX Mercury Radeon RX 9070 XT OC White Gaming RGB 16GB GDDR6 (RX-97TRGBBW9)",
+      "chip": "Radeon RX 9070 XT",
+      "vram_gb": 16,
+      "price_pln": 5507.99,
+      "currency": "PLN"
+    },
+    {
+      "store": "morele",
+      "url": "https://www.morele.net/karta-graficzna-pny-geforce-rtx-5070-ti-triple-fan-overclocked-16gb-gddr7-dlss4-vcg5070t16tfxpb1-o-14481848/",
+      "name": "Karta graficzna PNY GeForce RTX 5070 Ti Triple Fan Overclocked 16GB GDDR7 DLSS4 (VCG5070T16TFXPB1-O)",
+      "chip": "GeForce RTX 5070 Ti",
+      "vram_gb": 16,
+      "price_pln": 7405.94,
+      "currency": "PLN"
+    },
+    {
+      "store": "morele",
+      "url": "https://www.morele.net/karta-graficzna-gigabyte-geforce-rtx-5070-eagle-oc-ice-sff-12gb-gddr7-dlss4-gv-n5070eagleoc-ice-12gd-14485388/",
+      "name": "Karta graficzna Gigabyte GeForce RTX 5070 Eagle OC ICE SFF 12GB GDDR7 DLSS4 (GV-N5070EAGLEOC ICE-12GD)",
+      "chip": "GeForce RTX 5070",
+      "vram_gb": 12,
+      "price_pln": 5316.99,
+      "currency": "PLN"
+    },
+    {
+      "store": "morele",
+      "url": "https://www.morele.net/karta-graficzna-palit-geforce-rtx-5060-ti-dual-8gb-gddr7-dlss4-ne7506t019p1-gb2062d-14848083/",
+      "name": "Karta graficzna Palit GeForce RTX 5060 Ti Dual 8GB GDDR7 DLSS4 (NE7506T019P1-GB2062D)",
+      "chip": "GeForce RTX 5060 Ti",
       "vram_gb": 8,
-      "price_pln": 2981.68,
+      "price_pln": 2937.72,
       "currency": "PLN"
     },
     {
@@ -417,20 +408,38 @@
     },
     {
       "store": "morele",
-      "url": "https://www.morele.net/karta-graficzna-asus-prime-geforce-rtx-5060-ti-oc-16gb-gddr7-dlss4-prime-rtx5060ti-o16g-14853320/",
-      "name": "Karta graficzna Asus Prime GeForce RTX 5060 Ti OC 16GB GDDR7 DLSS4 (PRIME-RTX5060TI-O16G)",
-      "chip": "GeForce RTX 5060 Ti",
-      "vram_gb": 16,
-      "price_pln": 5059.1,
-      "currency": "PLN"
-    },
-    {
-      "store": "morele",
       "url": "https://www.morele.net/karta-graficzna-sapphire-pulse-radeon-rx-9060-xt-16gb-gddr6-11350-03-20g-15250944/",
       "name": "Karta graficzna Sapphire Pulse Radeon RX 9060 XT 16GB GDDR6 (11350-03-20G)",
       "chip": "Radeon RX 9060 XT",
       "vram_gb": 16,
       "price_pln": 3784.08,
+      "currency": "PLN"
+    },
+    {
+      "store": "morele",
+      "url": "https://www.morele.net/karta-graficzna-asus-prime-geforce-rtx-5060-ti-oc-16gb-gddr7-dlss4-prime-rtx5060ti-o16g-14853320/",
+      "name": "Karta graficzna Asus Prime GeForce RTX 5060 Ti OC 16GB GDDR7 DLSS4 (PRIME-RTX5060TI-O16G)",
+      "chip": "GeForce RTX 5060 Ti",
+      "vram_gb": 16,
+      "price_pln": 5843.99,
+      "currency": "PLN"
+    },
+    {
+      "store": "morele",
+      "url": "https://www.morele.net/karta-graficzna-sapphire-nitro-radeon-rx-9070-xt-oc-crimson-desert-16gb-gddr6-11348-10-20g-15816122/",
+      "name": "Karta graficzna Sapphire Nitro+ Radeon RX 9070 XT OC Crimson Desert 16GB GDDR6 (11348-10-20G)",
+      "chip": "Radeon RX 9070 XT",
+      "vram_gb": 16,
+      "price_pln": 5599.99,
+      "currency": "PLN"
+    },
+    {
+      "store": "morele",
+      "url": "https://www.morele.net/karta-graficzna-powercolor-hellhound-radeon-rx-9070-xt-16gb-gddr6-rx9070xt-16g-l-oc-14749710/",
+      "name": "Karta graficzna PowerColor Hellhound Radeon RX 9070 XT 16GB GDDR6 (RX9070XT 16G-L/OC)",
+      "chip": "Radeon RX 9070 XT",
+      "vram_gb": 16,
+      "price_pln": 5523.99,
       "currency": "PLN"
     },
     {
@@ -444,20 +453,20 @@
     },
     {
       "store": "morele",
-      "url": "https://www.morele.net/karta-graficzna-pny-geforce-rtx-5060-ti-overclocked-dual-fan-16gb-gddr7-dlss4-vcg5060t16dfxpb1-o-15112583/",
-      "name": "Karta graficzna PNY GeForce RTX 5060 Ti Overclocked Dual Fan 16GB GDDR7 DLSS4 (VCG5060T16DFXPB1-O)",
-      "chip": "GeForce RTX 5060 Ti",
-      "vram_gb": 16,
-      "price_pln": 4053.98,
-      "currency": "PLN"
-    },
-    {
-      "store": "morele",
       "url": "https://www.morele.net/karta-graficzna-gigabyte-geforce-rtx-5070-ti-windforce-oc-sff-16gb-gddr7-dlss4-gv-n507twf3oc-16gd-14485558/",
       "name": "Karta graficzna Gigabyte GeForce RTX 5070 Ti Windforce OC SFF 16GB GDDR7 DLSS4 (GV-N507TWF3OC-16GD)",
       "chip": "GeForce RTX 5070 Ti",
       "vram_gb": 16,
       "price_pln": 8057.39,
+      "currency": "PLN"
+    },
+    {
+      "store": "morele",
+      "url": "https://www.morele.net/karta-graficzna-pny-geforce-rtx-5060-ti-overclocked-dual-fan-16gb-gddr7-dlss4-vcg5060t16dfxpb1-o-15112583/",
+      "name": "Karta graficzna PNY GeForce RTX 5060 Ti Overclocked Dual Fan 16GB GDDR7 DLSS4 (VCG5060T16DFXPB1-O)",
+      "chip": "GeForce RTX 5060 Ti",
+      "vram_gb": 16,
+      "price_pln": 4053.98,
       "currency": "PLN"
     },
     {
@@ -471,20 +480,11 @@
     },
     {
       "store": "morele",
-      "url": "https://www.morele.net/karta-graficzna-powercolor-hellhound-radeon-rx-9070-xt-16gb-gddr6-rx9070xt-16g-l-oc-14749710/",
-      "name": "Karta graficzna PowerColor Hellhound Radeon RX 9070 XT 16GB GDDR6 (RX9070XT 16G-L/OC)",
-      "chip": "Radeon RX 9070 XT",
-      "vram_gb": 16,
-      "price_pln": 5531.99,
-      "currency": "PLN"
-    },
-    {
-      "store": "morele",
-      "url": "https://www.morele.net/karta-graficzna-xfx-swift-radeon-rx-9070-xt-white-triple-fan-gaming-16gb-gddr6-rx-97tswf3w9-14748309/",
-      "name": "Karta graficzna XFX Swift Radeon RX 9070 XT White Triple Fan Gaming 16GB GDDR6 (RX-97TSWF3W9)",
-      "chip": "Radeon RX 9070 XT",
-      "vram_gb": 16,
-      "price_pln": 5069.86,
+      "url": "https://www.morele.net/karta-graficzna-palit-geforce-rtx-3050-stormx-6gb-gddr6-ne63050018je-1072f-15598166/",
+      "name": "Karta graficzna Palit GeForce RTX 3050 StormX 6GB GDDR6 (NE63050018JE-1072F)",
+      "chip": "GeForce RTX 3050",
+      "vram_gb": 6,
+      "price_pln": 1399.0,
       "currency": "PLN"
     },
     {
@@ -498,92 +498,11 @@
     },
     {
       "store": "morele",
-      "url": "https://www.morele.net/karta-graficzna-gigabyte-geforce-rtx-3060-gaming-oc-12g-gv-n3060gaming-oc-12gd-2-0-5948081/",
-      "name": "Karta graficzna Gigabyte GeForce RTX 3060 Gaming OC 12G (GV-N3060GAMING OC-12GD 2.0)",
-      "chip": "GeForce RTX 3060",
-      "vram_gb": 12,
-      "price_pln": 2465.99,
-      "currency": "PLN"
-    },
-    {
-      "store": "morele",
-      "url": "https://www.morele.net/karta-graficzna-sapphire-pulse-radeon-rx-9060-xt-8gb-gddr6-11350-05-20g-15568610/",
-      "name": "Karta graficzna Sapphire Pulse Radeon RX 9060 XT 8GB GDDR6 (11350-05-20G)",
-      "chip": "Radeon RX 9060 XT",
-      "vram_gb": 8,
-      "price_pln": 2910.0,
-      "currency": "PLN"
-    },
-    {
-      "store": "morele",
-      "url": "https://www.morele.net/karta-graficzna-gigabyte-aorus-geforce-rtx-5080-master-16gb-gddr7-dlss4-gv-n5080aorus-m-16gd-14485972/",
-      "name": "Karta graficzna Gigabyte AORUS GeForce RTX 5080 Master 16GB GDDR7 DLSS4 (GV-N5080AORUS M-16GD)",
-      "chip": "GeForce RTX 5080",
-      "vram_gb": 16,
-      "price_pln": 13909.96,
-      "currency": "PLN"
-    },
-    {
-      "store": "morele",
-      "url": "https://www.morele.net/karta-graficzna-asus-prime-radeon-rx-9060-xt-oc-16gb-gddr6-prime-rx9060xt-o16g-15251028/",
-      "name": "Karta graficzna Asus Prime Radeon RX 9060 XT OC 16GB GDDR6 (PRIME-RX9060XT-O16G)",
-      "chip": "Radeon RX 9060 XT",
-      "vram_gb": 16,
-      "price_pln": 4932.66,
-      "currency": "PLN"
-    },
-    {
-      "store": "morele",
-      "url": "https://www.morele.net/karta-graficzna-palit-geforce-rtx-5070-infinity-3-12gb-gddr7-dlss4-ne75070019k9-gb2050s-14770639/",
-      "name": "Karta graficzna Palit GeForce RTX 5070 Infinity 3 12GB GDDR7 DLSS4 (NE75070019K9-GB2050S)",
-      "chip": "GeForce RTX 5070",
-      "vram_gb": 12,
-      "price_pln": 4539.48,
-      "currency": "PLN"
-    },
-    {
-      "store": "morele",
-      "url": "https://www.morele.net/karta-graficzna-asus-dual-geforce-rtx-3060-gaming-oc-12gb-gddr6-dual-rtx3060-o12g-v2-5948085/",
-      "name": "Karta graficzna Asus Dual GeForce RTX 3060 Gaming OC 12GB GDDR6 (DUAL-RTX3060-O12G-V2)",
-      "chip": "GeForce RTX 3060",
-      "vram_gb": 12,
-      "price_pln": 2339.45,
-      "currency": "PLN"
-    },
-    {
-      "store": "morele",
-      "url": "https://www.morele.net/karta-graficzna-msi-geforce-rtx-5060-ventus-2x-oc-8gb-gddr7-dlss4-15233914/",
-      "name": "Karta graficzna MSI GeForce RTX 5060 Ventus 2X OC 8GB GDDR7 DLSS4",
+      "url": "https://www.morele.net/karta-graficzna-msi-geforce-rtx-5060-gaming-oc-8gb-gddr7-dlss4-15160390/",
+      "name": "Karta graficzna MSI GeForce RTX 5060 Gaming OC 8GB GDDR7 DLSS4",
       "chip": "GeForce RTX 5060",
       "vram_gb": 8,
-      "price_pln": 3083.03,
-      "currency": "PLN"
-    },
-    {
-      "store": "morele",
-      "url": "https://www.morele.net/karta-graficzna-palit-geforce-rtx-3050-stormx-6gb-gddr6-ne63050018je-1072f-15598166/",
-      "name": "Karta graficzna Palit GeForce RTX 3050 StormX 6GB GDDR6 (NE63050018JE-1072F)",
-      "chip": "GeForce RTX 3050",
-      "vram_gb": 6,
-      "price_pln": 1399.0,
-      "currency": "PLN"
-    },
-    {
-      "store": "morele",
-      "url": "https://www.morele.net/karta-graficzna-asus-prime-radeon-rx-9070-gre-oc-evo-12gb-gddr6-prime-rx9070gre-o12g-evo-600597062/",
-      "name": "Karta graficzna Asus Prime Radeon RX 9070 GRE OC EVO 12GB GDDR6 (PRIME-RX9070GRE-O12G-EVO)",
-      "chip": "Radeon RX 9070 GRE",
-      "vram_gb": 12,
-      "price_pln": 3999.0,
-      "currency": "PLN"
-    },
-    {
-      "store": "morele",
-      "url": "https://www.morele.net/karta-graficzna-sapphire-pulse-radeon-rx-9070-gre-12gb-gddr6-11354-01-20g-600124126/",
-      "name": "Karta graficzna Sapphire Pulse Radeon RX 9070 GRE 12GB GDDR6 (11354-01-20G)",
-      "chip": "Radeon RX 9070 GRE",
-      "vram_gb": 12,
-      "price_pln": 3626.9,
+      "price_pln": 2981.68,
       "currency": "PLN"
     },
     {
@@ -597,11 +516,92 @@
     },
     {
       "store": "morele",
-      "url": "https://www.morele.net/karta-graficzna-xfx-swift-radeon-rx-9070-gre-triple-fan-gaming-12gb-gddr6-rx-97gre29b7-600118442/",
-      "name": "Karta graficzna XFX Swift Radeon RX 9070 GRE Triple Fan Gaming 12GB GDDR6 (RX-97GRE29B7)",
+      "url": "https://www.morele.net/karta-graficzna-sapphire-pulse-radeon-rx-9060-xt-8gb-gddr6-11350-05-20g-15568610/",
+      "name": "Karta graficzna Sapphire Pulse Radeon RX 9060 XT 8GB GDDR6 (11350-05-20G)",
+      "chip": "Radeon RX 9060 XT",
+      "vram_gb": 8,
+      "price_pln": 2910.0,
+      "currency": "PLN"
+    },
+    {
+      "store": "morele",
+      "url": "https://www.morele.net/karta-graficzna-xfx-swift-radeon-rx-9070-xt-white-triple-fan-gaming-16gb-gddr6-rx-97tswf3w9-14748309/",
+      "name": "Karta graficzna XFX Swift Radeon RX 9070 XT White Triple Fan Gaming 16GB GDDR6 (RX-97TSWF3W9)",
+      "chip": "Radeon RX 9070 XT",
+      "vram_gb": 16,
+      "price_pln": 5069.86,
+      "currency": "PLN"
+    },
+    {
+      "store": "morele",
+      "url": "https://www.morele.net/karta-graficzna-palit-geforce-rtx-5070-infinity-3-12gb-gddr7-dlss4-ne75070019k9-gb2050s-14770639/",
+      "name": "Karta graficzna Palit GeForce RTX 5070 Infinity 3 12GB GDDR7 DLSS4 (NE75070019K9-GB2050S)",
+      "chip": "GeForce RTX 5070",
+      "vram_gb": 12,
+      "price_pln": 4656.55,
+      "currency": "PLN"
+    },
+    {
+      "store": "morele",
+      "url": "https://www.morele.net/karta-graficzna-asus-prime-radeon-rx-9060-xt-oc-16gb-gddr6-prime-rx9060xt-o16g-15251028/",
+      "name": "Karta graficzna Asus Prime Radeon RX 9060 XT OC 16GB GDDR6 (PRIME-RX9060XT-O16G)",
+      "chip": "Radeon RX 9060 XT",
+      "vram_gb": 16,
+      "price_pln": 4932.66,
+      "currency": "PLN"
+    },
+    {
+      "store": "morele",
+      "url": "https://www.morele.net/karta-graficzna-asus-dual-geforce-rtx-3060-gaming-oc-12gb-gddr6-dual-rtx3060-o12g-v2-5948085/",
+      "name": "Karta graficzna Asus Dual GeForce RTX 3060 Gaming OC 12GB GDDR6 (DUAL-RTX3060-O12G-V2)",
+      "chip": "GeForce RTX 3060",
+      "vram_gb": 12,
+      "price_pln": 2339.45,
+      "currency": "PLN"
+    },
+    {
+      "store": "morele",
+      "url": "https://www.morele.net/karta-graficzna-gigabyte-geforce-rtx-3060-gaming-oc-12g-gv-n3060gaming-oc-12gd-2-0-5948081/",
+      "name": "Karta graficzna Gigabyte GeForce RTX 3060 Gaming OC 12G (GV-N3060GAMING OC-12GD 2.0)",
+      "chip": "GeForce RTX 3060",
+      "vram_gb": 12,
+      "price_pln": 2465.99,
+      "currency": "PLN"
+    },
+    {
+      "store": "morele",
+      "url": "https://www.morele.net/karta-graficzna-gigabyte-aorus-geforce-rtx-5080-master-16gb-gddr7-dlss4-gv-n5080aorus-m-16gd-14485972/",
+      "name": "Karta graficzna Gigabyte AORUS GeForce RTX 5080 Master 16GB GDDR7 DLSS4 (GV-N5080AORUS M-16GD)",
+      "chip": "GeForce RTX 5080",
+      "vram_gb": 16,
+      "price_pln": 13909.96,
+      "currency": "PLN"
+    },
+    {
+      "store": "morele",
+      "url": "https://www.morele.net/karta-graficzna-asus-prime-radeon-rx-9070-gre-oc-evo-12gb-gddr6-prime-rx9070gre-o12g-evo-600597062/",
+      "name": "Karta graficzna Asus Prime Radeon RX 9070 GRE OC EVO 12GB GDDR6 (PRIME-RX9070GRE-O12G-EVO)",
       "chip": "Radeon RX 9070 GRE",
       "vram_gb": 12,
-      "price_pln": 3972.89,
+      "price_pln": 3999.0,
+      "currency": "PLN"
+    },
+    {
+      "store": "morele",
+      "url": "https://www.morele.net/karta-graficzna-gigabyte-geforce-rtx-5070-ti-eagle-oc-sff-16gb-gddr7-dlss4-gv-n507teagle-oc-16gd-14485561/",
+      "name": "Karta graficzna Gigabyte GeForce RTX 5070 Ti Eagle OC SFF 16GB GDDR7 DLSS4 (GV-N507TEAGLE OC-16GD)",
+      "chip": "GeForce RTX 5070 Ti",
+      "vram_gb": 16,
+      "price_pln": 7348.9,
+      "currency": "PLN"
+    },
+    {
+      "store": "morele",
+      "url": "https://www.morele.net/karta-graficzna-sapphire-pulse-radeon-rx-9070-gre-12gb-gddr6-11354-01-20g-600124126/",
+      "name": "Karta graficzna Sapphire Pulse Radeon RX 9070 GRE 12GB GDDR6 (11354-01-20G)",
+      "chip": "Radeon RX 9070 GRE",
+      "vram_gb": 12,
+      "price_pln": 3626.9,
       "currency": "PLN"
     },
     {
@@ -610,7 +610,7 @@
       "name": "Karta graficzna Gigabyte AORUS Radeon RX 9070 XT Elite 16GB GDDR6 (GV-R9070XTAORUS E-16GD)",
       "chip": "Radeon RX 9070 XT",
       "vram_gb": 16,
-      "price_pln": 5599.99,
+      "price_pln": 6088.56,
       "currency": "PLN"
     },
     {
@@ -628,16 +628,16 @@
       "name": "Karta graficzna Gigabyte GeForce RTX 5060 Ti Gaming OC 16GB GDDR7 DLSS4 (GV-N506TGAMING OC-16GD)",
       "chip": "GeForce RTX 5060 Ti",
       "vram_gb": 16,
-      "price_pln": 4352.89,
+      "price_pln": 4351.58,
       "currency": "PLN"
     },
     {
       "store": "morele",
-      "url": "https://www.morele.net/karta-graficzna-gigabyte-geforce-rtx-5070-ti-eagle-oc-sff-16gb-gddr7-dlss4-gv-n507teagle-oc-16gd-14485561/",
-      "name": "Karta graficzna Gigabyte GeForce RTX 5070 Ti Eagle OC SFF 16GB GDDR7 DLSS4 (GV-N507TEAGLE OC-16GD)",
-      "chip": "GeForce RTX 5070 Ti",
-      "vram_gb": 16,
-      "price_pln": 7348.9,
+      "url": "https://www.morele.net/karta-graficzna-msi-geforce-rtx-5060-ventus-2x-oc-8gb-gddr7-dlss4-15233914/",
+      "name": "Karta graficzna MSI GeForce RTX 5060 Ventus 2X OC 8GB GDDR7 DLSS4",
+      "chip": "GeForce RTX 5060",
+      "vram_gb": 8,
+      "price_pln": 3083.03,
       "currency": "PLN"
     },
     {
@@ -651,24 +651,6 @@
     },
     {
       "store": "morele",
-      "url": "https://www.morele.net/karta-graficzna-asus-prime-geforce-rtx-5080-oc-16gb-gddr7-dlss4-prime-rtx5080-o16g-14485259/",
-      "name": "Karta graficzna Asus Prime GeForce RTX 5080 OC 16GB GDDR7 DLSS4 (PRIME-RTX5080-O16G)",
-      "chip": "GeForce RTX 5080",
-      "vram_gb": 16,
-      "price_pln": 10508.14,
-      "currency": "PLN"
-    },
-    {
-      "store": "morele",
-      "url": "https://www.morele.net/karta-graficzna-sapphire-nitro-radeon-rx-9060-xt-16gb-gddr6-11350-01-20g-15250942/",
-      "name": "Karta graficzna Sapphire Nitro+ Radeon RX 9060 XT 16GB GDDR6 (11350-01-20G)",
-      "chip": "Radeon RX 9060 XT",
-      "vram_gb": 16,
-      "price_pln": 4528.62,
-      "currency": "PLN"
-    },
-    {
-      "store": "morele",
       "url": "https://www.morele.net/karta-graficzna-gigabyte-geforce-rtx-5060-ti-windforce-oc-8gb-gddr7-dlss4-gv-n506twf2oc-8gd-14848076/",
       "name": "Karta graficzna Gigabyte GeForce RTX 5060 Ti Windforce OC 8GB GDDR7 DLSS4 (GV-N506TWF2OC-8GD)",
       "chip": "GeForce RTX 5060 Ti",
@@ -678,11 +660,20 @@
     },
     {
       "store": "morele",
-      "url": "https://www.morele.net/karta-graficzna-sapphire-pulse-radeon-rx-9060-xt-oc-8gb-gddr6-11350-04-20g-15250947/",
-      "name": "Karta graficzna Sapphire Pulse Radeon RX 9060 XT OC 8GB GDDR6 (11350-04-20G)",
-      "chip": "Radeon RX 9060 XT",
-      "vram_gb": 8,
-      "price_pln": 2965.99,
+      "url": "https://www.morele.net/karta-graficzna-asus-prime-geforce-rtx-5080-oc-16gb-gddr7-dlss4-prime-rtx5080-o16g-14485259/",
+      "name": "Karta graficzna Asus Prime GeForce RTX 5080 OC 16GB GDDR7 DLSS4 (PRIME-RTX5080-O16G)",
+      "chip": "GeForce RTX 5080",
+      "vram_gb": 16,
+      "price_pln": 10508.14,
+      "currency": "PLN"
+    },
+    {
+      "store": "morele",
+      "url": "https://www.morele.net/karta-graficzna-xfx-swift-radeon-rx-9070-gre-triple-fan-gaming-12gb-gddr6-rx-97gre29b7-600118442/",
+      "name": "Karta graficzna XFX Swift Radeon RX 9070 GRE Triple Fan Gaming 12GB GDDR6 (RX-97GRE29B7)",
+      "chip": "Radeon RX 9070 GRE",
+      "vram_gb": 12,
+      "price_pln": 3928.0,
       "currency": "PLN"
     },
     {
@@ -691,16 +682,7 @@
       "name": "Karta graficzna Gigabyte GeForce RTX 5080 Windforce OC SFF 16GB GDDR7 DLSS4 (GV-N5080WF3OC-16GD)",
       "chip": "GeForce RTX 5080",
       "vram_gb": 16,
-      "price_pln": 9599.0,
-      "currency": "PLN"
-    },
-    {
-      "store": "morele",
-      "url": "https://www.morele.net/karta-graficzna-pny-geforce-rtx-5080-triple-fan-overclocked-16gb-gddr7-dlss4-vcg508016tfxpb1-o-14481803/",
-      "name": "Karta graficzna PNY GeForce RTX 5080 Triple Fan Overclocked 16GB GDDR7 DLSS4 (VCG508016TFXPB1-O)",
-      "chip": "GeForce RTX 5080",
-      "vram_gb": 16,
-      "price_pln": 10257.99,
+      "price_pln": 9674.89,
       "currency": "PLN"
     },
     {
@@ -723,6 +705,15 @@
     },
     {
       "store": "morele",
+      "url": "https://www.morele.net/karta-graficzna-sapphire-nitro-radeon-rx-9060-xt-16gb-gddr6-11350-01-20g-15250942/",
+      "name": "Karta graficzna Sapphire Nitro+ Radeon RX 9060 XT 16GB GDDR6 (11350-01-20G)",
+      "chip": "Radeon RX 9060 XT",
+      "vram_gb": 16,
+      "price_pln": 4528.62,
+      "currency": "PLN"
+    },
+    {
+      "store": "morele",
       "url": "https://www.morele.net/karta-graficzna-powercolor-reaper-radeon-rx-9070-xt-16gb-gddr6-rx9070xt-16g-a-14732570/",
       "name": "Karta graficzna PowerColor Reaper Radeon RX 9070 XT 16GB GDDR6 (RX9070XT 16G-A)",
       "chip": "Radeon RX 9070 XT",
@@ -741,11 +732,20 @@
     },
     {
       "store": "morele",
-      "url": "https://www.morele.net/karta-graficzna-palit-geforce-rtx-3060-infinity-2-oc-12gb-gddr6-ne63060u19k9-pg190l-600229186/",
-      "name": "Karta graficzna Palit GeForce RTX 3060 Infinity 2 OC 12GB GDDR6 (NE63060U19K9-PG190L)",
-      "chip": "GeForce RTX 3060",
-      "vram_gb": 12,
-      "price_pln": 2123.94,
+      "url": "https://www.morele.net/karta-graficzna-sapphire-pulse-radeon-rx-9060-xt-oc-8gb-gddr6-11350-04-20g-15250947/",
+      "name": "Karta graficzna Sapphire Pulse Radeon RX 9060 XT OC 8GB GDDR6 (11350-04-20G)",
+      "chip": "Radeon RX 9060 XT",
+      "vram_gb": 8,
+      "price_pln": 2963.99,
+      "currency": "PLN"
+    },
+    {
+      "store": "morele",
+      "url": "https://www.morele.net/karta-graficzna-pny-geforce-rtx-5080-triple-fan-overclocked-16gb-gddr7-dlss4-vcg508016tfxpb1-o-14481803/",
+      "name": "Karta graficzna PNY GeForce RTX 5080 Triple Fan Overclocked 16GB GDDR7 DLSS4 (VCG508016TFXPB1-O)",
+      "chip": "GeForce RTX 5080",
+      "vram_gb": 16,
+      "price_pln": 10242.99,
       "currency": "PLN"
     },
     {
@@ -755,15 +755,6 @@
       "chip": "Radeon RX 9070",
       "vram_gb": 16,
       "price_pln": 4628.0,
-      "currency": "PLN"
-    },
-    {
-      "store": "morele",
-      "url": "https://www.morele.net/karta-graficzna-asus-tuf-gaming-geforce-rtx-5080-oc-16gb-gddr7-dlss4-tuf-rtx5080-o16g-gaming-14485133/",
-      "name": "Karta graficzna Asus TUF Gaming GeForce RTX 5080 OC 16GB GDDR7 DLSS4 (TUF-RTX5080-O16G-GAMING)",
-      "chip": "GeForce RTX 5080",
-      "vram_gb": 16,
-      "price_pln": 10532.89,
       "currency": "PLN"
     },
     {
@@ -786,11 +777,20 @@
     },
     {
       "store": "morele",
+      "url": "https://www.morele.net/karta-graficzna-asus-tuf-gaming-geforce-rtx-5080-oc-16gb-gddr7-dlss4-tuf-rtx5080-o16g-gaming-14485133/",
+      "name": "Karta graficzna Asus TUF Gaming GeForce RTX 5080 OC 16GB GDDR7 DLSS4 (TUF-RTX5080-O16G-GAMING)",
+      "chip": "GeForce RTX 5080",
+      "vram_gb": 16,
+      "price_pln": 10532.89,
+      "currency": "PLN"
+    },
+    {
+      "store": "morele",
       "url": "https://www.morele.net/karta-graficzna-msi-geforce-rtx-5090-gaming-trio-oc-32gb-gddr7-14471823/",
       "name": "Karta graficzna MSI GeForce RTX 5090 Gaming Trio OC 32GB GDDR7",
       "chip": "GeForce RTX 5090",
       "vram_gb": 32,
-      "price_pln": 40917.99,
+      "price_pln": 40874.99,
       "currency": "PLN"
     },
     {
@@ -813,20 +813,20 @@
     },
     {
       "store": "morele",
-      "url": "https://www.morele.net/karta-graficzna-powercolor-hellhound-reva-radeon-rx-9070-xt-16gb-gddr6-rx9070xt-16g-l-oc-reva-15607557/",
-      "name": "Karta graficzna PowerColor Hellhound Reva Radeon RX 9070 XT 16GB GDDR6 (RX9070XT 16G-L/OC/REVA)",
-      "chip": "Radeon RX 9070 XT",
-      "vram_gb": 16,
-      "price_pln": 5932.99,
+      "url": "https://www.morele.net/karta-graficzna-palit-geforce-rtx-3060-infinity-2-oc-12gb-gddr6-ne63060u19k9-pg190l-600229186/",
+      "name": "Karta graficzna Palit GeForce RTX 3060 Infinity 2 OC 12GB GDDR6 (NE63060U19K9-PG190L)",
+      "chip": "GeForce RTX 3060",
+      "vram_gb": 12,
+      "price_pln": 2123.94,
       "currency": "PLN"
     },
     {
       "store": "morele",
-      "url": "https://www.morele.net/karta-graficzna-asrock-radeon-rx-9060-xt-challenger-oc-16gb-gddr6-rx9060xt-cl-16go-15273447/",
-      "name": "Karta graficzna ASRock Radeon RX 9060 XT Challenger OC 16GB GDDR6 (RX9060XT CL 16GO)",
-      "chip": "Radeon RX 9060 XT",
+      "url": "https://www.morele.net/karta-graficzna-powercolor-hellhound-reva-radeon-rx-9070-xt-16gb-gddr6-rx9070xt-16g-l-oc-reva-15607557/",
+      "name": "Karta graficzna PowerColor Hellhound Reva Radeon RX 9070 XT 16GB GDDR6 (RX9070XT 16G-L/OC/REVA)",
+      "chip": "Radeon RX 9070 XT",
       "vram_gb": 16,
-      "price_pln": 3930.2,
+      "price_pln": 5925.99,
       "currency": "PLN"
     },
     {
@@ -849,29 +849,29 @@
     },
     {
       "store": "morele",
+      "url": "https://www.morele.net/karta-graficzna-asrock-radeon-rx-9060-xt-challenger-oc-16gb-gddr6-rx9060xt-cl-16go-15273447/",
+      "name": "Karta graficzna ASRock Radeon RX 9060 XT Challenger OC 16GB GDDR6 (RX9060XT CL 16GO)",
+      "chip": "Radeon RX 9060 XT",
+      "vram_gb": 16,
+      "price_pln": 3907.81,
+      "currency": "PLN"
+    },
+    {
+      "store": "morele",
+      "url": "https://www.morele.net/karta-graficzna-powercolor-reaper-radeon-rx-9070-16gb-gddr6-rx9070-16g-a-14739188/",
+      "name": "Karta graficzna PowerColor Reaper Radeon RX 9070 16GB GDDR6 (RX9070 16G-A)",
+      "chip": "Radeon RX 9070",
+      "vram_gb": 16,
+      "price_pln": 4445.42,
+      "currency": "PLN"
+    },
+    {
+      "store": "morele",
       "url": "https://www.morele.net/karta-graficzna-gigabyte-geforce-rtx-5060-ti-eagle-max-oc-8gb-gddr7-dlss4-gv-n506teaglemax-oc-8gd-15461604/",
       "name": "Karta graficzna Gigabyte GeForce RTX 5060 Ti Eagle MAX OC 8GB GDDR7 DLSS4 (GV-N506TEAGLEMAX OC-8GD)",
       "chip": "GeForce RTX 5060 Ti",
       "vram_gb": 8,
       "price_pln": 2999.99,
-      "currency": "PLN"
-    },
-    {
-      "store": "morele",
-      "url": "https://www.morele.net/karta-graficzna-gigabyte-aorus-geforce-rtx-5090-master-32gb-gddr7-dlss4-gv-n5090aorus-m-32gd-14485559/",
-      "name": "Karta graficzna Gigabyte AORUS GeForce RTX 5090 Master 32GB GDDR7 DLSS4 (GV-N5090AORUS M-32GD)",
-      "chip": "GeForce RTX 5090",
-      "vram_gb": 32,
-      "price_pln": 38435.5,
-      "currency": "PLN"
-    },
-    {
-      "store": "morele",
-      "url": "https://www.morele.net/karta-graficzna-powercolor-red-devil-radeon-rx-9070-xt-16gb-gddr6-rx9070xt-16g-e-oc-14747905/",
-      "name": "Karta graficzna PowerColor Red Devil Radeon RX 9070 XT 16GB GDDR6 (RX9070XT 16G-E/OC)",
-      "chip": "Radeon RX 9070 XT",
-      "vram_gb": 16,
-      "price_pln": 5744.99,
       "currency": "PLN"
     },
     {
@@ -885,11 +885,29 @@
     },
     {
       "store": "morele",
+      "url": "https://www.morele.net/karta-graficzna-powercolor-red-devil-radeon-rx-9070-xt-16gb-gddr6-rx9070xt-16g-e-oc-14747905/",
+      "name": "Karta graficzna PowerColor Red Devil Radeon RX 9070 XT 16GB GDDR6 (RX9070XT 16G-E/OC)",
+      "chip": "Radeon RX 9070 XT",
+      "vram_gb": 16,
+      "price_pln": 5736.99,
+      "currency": "PLN"
+    },
+    {
+      "store": "morele",
       "url": "https://www.morele.net/karta-graficzna-gigabyte-aorus-geforce-rtx-5070-ti-master-16gb-gddr7-dlss4-gv-n507taorus-m-16gd-14485973/",
       "name": "Karta graficzna Gigabyte AORUS GeForce RTX 5070 Ti Master 16GB GDDR7 DLSS4 (GV-N507TAORUS M-16GD)",
       "chip": "GeForce RTX 5070 Ti",
       "vram_gb": 16,
       "price_pln": 8983.03,
+      "currency": "PLN"
+    },
+    {
+      "store": "morele",
+      "url": "https://www.morele.net/karta-graficzna-pny-geforce-rtx-5060-ti-epic-x-rgb-overclocked-triple-fan-16gb-gddr7-dlss4-vcg5060t16tfxxpb1-o-15177216/",
+      "name": "Karta graficzna PNY GeForce RTX 5060 Ti Epic-X RGB Overclocked Triple Fan 16GB GDDR7 DLSS4 (VCG5060T16TFXXPB1-O)",
+      "chip": "GeForce RTX 5060 Ti",
+      "vram_gb": 16,
+      "price_pln": 4015.09,
       "currency": "PLN"
     },
     {
@@ -912,20 +930,20 @@
     },
     {
       "store": "morele",
-      "url": "https://www.morele.net/karta-graficzna-pny-geforce-rtx-5070-argb-epic-x-rgb-overclocked-vcg507012tfxxpb1-o-14481849/",
-      "name": "Karta graficzna PNY GeForce RTX 5070 ARGB EPIC-X RGB Overclocked (VCG507012TFXXPB1-O)",
-      "chip": "GeForce RTX 5070",
-      "vram_gb": null,
-      "price_pln": 4799.0,
-      "currency": "PLN"
-    },
-    {
-      "store": "morele",
       "url": "https://www.morele.net/karta-graficzna-palit-geforce-rtx-5070-infinity-3-oc-12gb-gddr7-dlss4-ne75070s19k9-gb2050s-14846951/",
       "name": "Karta graficzna Palit GeForce RTX 5070 Infinity 3 OC 12GB GDDR7 DLSS4 (NE75070S19K9-GB2050S)",
       "chip": "GeForce RTX 5070",
       "vram_gb": 12,
       "price_pln": 4714.33,
+      "currency": "PLN"
+    },
+    {
+      "store": "morele",
+      "url": "https://www.morele.net/karta-graficzna-pny-geforce-rtx-5070-argb-epic-x-rgb-overclocked-vcg507012tfxxpb1-o-14481849/",
+      "name": "Karta graficzna PNY GeForce RTX 5070 ARGB EPIC-X RGB Overclocked (VCG507012TFXXPB1-O)",
+      "chip": "GeForce RTX 5070",
+      "vram_gb": null,
+      "price_pln": 4799.0,
       "currency": "PLN"
     },
     {
@@ -939,20 +957,11 @@
     },
     {
       "store": "morele",
-      "url": "https://www.morele.net/karta-graficzna-powercolor-reaper-radeon-rx-9070-16gb-gddr6-rx9070-16g-a-14739188/",
-      "name": "Karta graficzna PowerColor Reaper Radeon RX 9070 16GB GDDR6 (RX9070 16G-A)",
-      "chip": "Radeon RX 9070",
-      "vram_gb": 16,
-      "price_pln": 4445.42,
-      "currency": "PLN"
-    },
-    {
-      "store": "morele",
-      "url": "https://www.morele.net/karta-graficzna-gigabyte-geforce-rtx-5060-ti-eagle-oc-8gb-gddr7-dlss4-gv-n506teagle-oc-8gd-14848075/",
-      "name": "Karta graficzna Gigabyte GeForce RTX 5060 Ti Eagle OC 8GB GDDR7 DLSS4 (GV-N506TEAGLE OC-8GD)",
-      "chip": "GeForce RTX 5060 Ti",
+      "url": "https://www.morele.net/karta-graficzna-sapphire-pulse-radeon-rx-7600-gaming-oc-8gb-gddr6-11324-01-20g-12899797/",
+      "name": "Karta graficzna Sapphire Pulse Radeon RX 7600 Gaming OC 8GB GDDR6 (11324-01-20G)",
+      "chip": "Radeon RX 7600",
       "vram_gb": 8,
-      "price_pln": 3120.99,
+      "price_pln": 2225.12,
       "currency": "PLN"
     },
     {
@@ -993,15 +1002,6 @@
     },
     {
       "store": "morele",
-      "url": "https://www.morele.net/karta-graficzna-pny-geforce-rtx-5060-ti-epic-x-rgb-overclocked-triple-fan-16gb-gddr7-dlss4-vcg5060t16tfxxpb1-o-15177216/",
-      "name": "Karta graficzna PNY GeForce RTX 5060 Ti Epic-X RGB Overclocked Triple Fan 16GB GDDR7 DLSS4 (VCG5060T16TFXXPB1-O)",
-      "chip": "GeForce RTX 5060 Ti",
-      "vram_gb": 16,
-      "price_pln": 4015.09,
-      "currency": "PLN"
-    },
-    {
-      "store": "morele",
       "url": "https://www.morele.net/karta-graficzna-zotac-gaming-geforce-rtx-5080-solid-oc-white-16gb-gddr7-dlss4-zt-b50800q-10p-14982543/",
       "name": "Karta graficzna Zotac Gaming GeForce RTX 5080 SOLID OC White 16GB GDDR7 DLSS4 (ZT-B50800Q-10P)",
       "chip": "GeForce RTX 5080",
@@ -1020,15 +1020,6 @@
     },
     {
       "store": "morele",
-      "url": "https://www.morele.net/karta-graficzna-msi-geforce-rtx-3050-ventus-2x-e-oc-6gb-gddr6-14214021/",
-      "name": "Karta graficzna MSI GeForce RTX 3050 Ventus 2X E OC 6GB GDDR6",
-      "chip": "GeForce RTX 3050",
-      "vram_gb": 6,
-      "price_pln": 1450.9,
-      "currency": "PLN"
-    },
-    {
-      "store": "morele",
       "url": "https://www.morele.net/karta-graficzna-asus-dual-geforce-rtx-3050-oc-6gb-gddr6-dual-rtx3050-o6g-13177948/",
       "name": "Karta graficzna Asus Dual GeForce RTX 3050 OC 6GB GDDR6 (DUAL-RTX3050-O6G)",
       "chip": "GeForce RTX 3050",
@@ -1038,11 +1029,38 @@
     },
     {
       "store": "morele",
+      "url": "https://www.morele.net/karta-graficzna-asus-tuf-geforce-rtx-5070-ti-oc-16gb-gddr7-dlss4-tuf-rtx5070ti-o16g-gaming-14486744/",
+      "name": "Karta graficzna Asus TUF GeForce RTX 5070 Ti OC 16GB GDDR7 DLSS4 (TUF-RTX5070TI-O16G-GAMING)",
+      "chip": "GeForce RTX 5070 Ti",
+      "vram_gb": 16,
+      "price_pln": 9466.99,
+      "currency": "PLN"
+    },
+    {
+      "store": "morele",
       "url": "https://www.morele.net/karta-graficzna-gigabyte-geforce-rtx-5050-oc-low-profile-8gb-gddr6-dlss4-gv-n5050oc-8gl-15376031/",
       "name": "Karta graficzna Gigabyte GeForce RTX 5050 OC Low Profile 8GB GDDR6 DLSS4 (GV-N5050OC-8GL)",
       "chip": "GeForce RTX 5050",
       "vram_gb": 8,
       "price_pln": 2656.78,
+      "currency": "PLN"
+    },
+    {
+      "store": "morele",
+      "url": "https://www.morele.net/karta-graficzna-gigabyte-geforce-rtx-5060-ti-eagle-oc-8gb-gddr7-dlss4-gv-n506teagle-oc-8gd-14848075/",
+      "name": "Karta graficzna Gigabyte GeForce RTX 5060 Ti Eagle OC 8GB GDDR7 DLSS4 (GV-N506TEAGLE OC-8GD)",
+      "chip": "GeForce RTX 5060 Ti",
+      "vram_gb": 8,
+      "price_pln": 3116.99,
+      "currency": "PLN"
+    },
+    {
+      "store": "morele",
+      "url": "https://www.morele.net/karta-graficzna-msi-geforce-rtx-3050-ventus-2x-e-oc-6gb-gddr6-14214021/",
+      "name": "Karta graficzna MSI GeForce RTX 3050 Ventus 2X E OC 6GB GDDR6",
+      "chip": "GeForce RTX 3050",
+      "vram_gb": 6,
+      "price_pln": 1450.9,
       "currency": "PLN"
     },
     {
@@ -1065,20 +1083,11 @@
     },
     {
       "store": "morele",
-      "url": "https://www.morele.net/karta-graficzna-gigabyte-geforce-rtx-5060-aero-oc-8gb-gddr7-dlss4-gv-n5060aero-oc-8gd-15238579/",
-      "name": "Karta graficzna Gigabyte GeForce RTX 5060 Aero OC 8GB GDDR7 DLSS4 (GV-N5060AERO OC-8GD)",
-      "chip": "GeForce RTX 5060",
+      "url": "https://www.morele.net/karta-graficzna-palit-geforce-rtx-3070-ti-gamerock-8gb-gddr6x-ned307t019p2-1047g-5948149/",
+      "name": "Karta graficzna Palit GeForce RTX 3070 Ti GameRock 8GB GDDR6X (NED307T019P2-1047G)",
+      "chip": "GeForce RTX 3070 Ti",
       "vram_gb": 8,
-      "price_pln": 2906.3,
-      "currency": "PLN"
-    },
-    {
-      "store": "morele",
-      "url": "https://www.morele.net/karta-graficzna-sapphire-pulse-radeon-rx-7600-gaming-oc-8gb-gddr6-11324-01-20g-12899797/",
-      "name": "Karta graficzna Sapphire Pulse Radeon RX 7600 Gaming OC 8GB GDDR6 (11324-01-20G)",
-      "chip": "Radeon RX 7600",
-      "vram_gb": 8,
-      "price_pln": 2225.12,
+      "price_pln": 3133.43,
       "currency": "PLN"
     },
     {
@@ -1088,15 +1097,6 @@
       "chip": "GeForce RTX 5060 Ti",
       "vram_gb": 16,
       "price_pln": 4122.44,
-      "currency": "PLN"
-    },
-    {
-      "store": "morele",
-      "url": "https://www.morele.net/karta-graficzna-palit-geforce-rtx-3070-ti-gamerock-8gb-gddr6x-ned307t019p2-1047g-5948149/",
-      "name": "Karta graficzna Palit GeForce RTX 3070 Ti GameRock 8GB GDDR6X (NED307T019P2-1047G)",
-      "chip": "GeForce RTX 3070 Ti",
-      "vram_gb": 8,
-      "price_pln": 3133.43,
       "currency": "PLN"
     },
     {
@@ -1114,7 +1114,16 @@
       "name": "Karta graficzna Gigabyte GeForce RTX 5060 Ti Windforce MAX OC 8GB GDDR7 DLSS4 (GV-N506TWF2MAX OC-8GD)",
       "chip": "GeForce RTX 5060 Ti",
       "vram_gb": 8,
-      "price_pln": 3078.92,
+      "price_pln": 3078.02,
+      "currency": "PLN"
+    },
+    {
+      "store": "morele",
+      "url": "https://www.morele.net/karta-graficzna-sapphire-pulse-radeon-rx-9070-16gb-gddr6-11349-03-20g-14732578/",
+      "name": "Karta graficzna Sapphire Pulse Radeon RX 9070 16GB GDDR6 (11349-03-20G)",
+      "chip": "Radeon RX 9070",
+      "vram_gb": 16,
+      "price_pln": 6078.99,
       "currency": "PLN"
     },
     {
@@ -1146,11 +1155,11 @@
     },
     {
       "store": "morele",
-      "url": "https://www.morele.net/karta-graficzna-gigabyte-aorus-geforce-rtx-5080-master-ice-16gb-gddr7-dlss4-gv-n5080aorusm-ice-16gd-14485971/",
-      "name": "Karta graficzna Gigabyte AORUS GeForce RTX 5080 Master ICE 16GB GDDR7 DLSS4 (GV-N5080AORUSM ICE-16GD)",
-      "chip": "GeForce RTX 5080",
-      "vram_gb": 16,
-      "price_pln": 13490.99,
+      "url": "https://www.morele.net/karta-graficzna-gigabyte-geforce-rtx-5060-aero-oc-8gb-gddr7-dlss4-gv-n5060aero-oc-8gd-15238579/",
+      "name": "Karta graficzna Gigabyte GeForce RTX 5060 Aero OC 8GB GDDR7 DLSS4 (GV-N5060AERO OC-8GD)",
+      "chip": "GeForce RTX 5060",
+      "vram_gb": 8,
+      "price_pln": 2906.3,
       "currency": "PLN"
     },
     {
@@ -1164,6 +1173,24 @@
     },
     {
       "store": "morele",
+      "url": "https://www.morele.net/karta-graficzna-gigabyte-aorus-geforce-rtx-5080-master-ice-16gb-gddr7-dlss4-gv-n5080aorusm-ice-16gd-14485971/",
+      "name": "Karta graficzna Gigabyte AORUS GeForce RTX 5080 Master ICE 16GB GDDR7 DLSS4 (GV-N5080AORUSM ICE-16GD)",
+      "chip": "GeForce RTX 5080",
+      "vram_gb": 16,
+      "price_pln": 13490.99,
+      "currency": "PLN"
+    },
+    {
+      "store": "morele",
+      "url": "https://www.morele.net/karta-graficzna-powercolor-hellhound-radeon-rx-9060-xt-16gb-gddr6-rx9060xt-16g-l-oc-15250928/",
+      "name": "Karta graficzna PowerColor Hellhound Radeon RX 9060 XT 16GB GDDR6 (RX9060XT 16G-L/OC)",
+      "chip": "Radeon RX 9060 XT",
+      "vram_gb": 16,
+      "price_pln": 4134.99,
+      "currency": "PLN"
+    },
+    {
+      "store": "morele",
       "url": "https://www.morele.net/karta-graficzna-powercolor-fighter-v2-radeon-rx-7600-8gb-gddr6-rx-7600-8g-f-v2-15545497/",
       "name": "Karta graficzna PowerColor Fighter V2 Radeon RX 7600 8GB GDDR6 (RX 7600 8G-F/V2)",
       "chip": "Radeon RX 7600",
@@ -1173,29 +1200,11 @@
     },
     {
       "store": "morele",
-      "url": "https://www.morele.net/karta-graficzna-powercolor-hellhound-radeon-rx-9060-xt-16gb-gddr6-rx9060xt-16g-l-oc-15250928/",
-      "name": "Karta graficzna PowerColor Hellhound Radeon RX 9060 XT 16GB GDDR6 (RX9060XT 16G-L/OC)",
-      "chip": "Radeon RX 9060 XT",
-      "vram_gb": 16,
-      "price_pln": 4140.99,
-      "currency": "PLN"
-    },
-    {
-      "store": "morele",
       "url": "https://www.morele.net/karta-graficzna-palit-geforce-rtx-5060-infinity-2-oc-v1-8gb-gddr7-dlss4-ne75060v19p1-gb2051l-600565076/",
       "name": "Karta graficzna Palit GeForce RTX 5060 Infinity 2 OC V1 8GB GDDR7 DLSS4 (NE75060V19P1-GB2051L)",
       "chip": "GeForce RTX 5060",
       "vram_gb": 8,
-      "price_pln": 2788.99,
-      "currency": "PLN"
-    },
-    {
-      "store": "morele",
-      "url": "https://www.morele.net/karta-graficzna-sapphire-pulse-radeon-rx-9070-16gb-gddr6-11349-03-20g-14732578/",
-      "name": "Karta graficzna Sapphire Pulse Radeon RX 9070 16GB GDDR6 (11349-03-20G)",
-      "chip": "Radeon RX 9070",
-      "vram_gb": 16,
-      "price_pln": 6078.99,
+      "price_pln": 2784.99,
       "currency": "PLN"
     },
     {
@@ -1204,16 +1213,7 @@
       "name": "Karta graficzna Gigabyte GeForce RTX 5060 Ti Windforce MAX OC 16GB GDDR7 DLSS4 (GV-N506TWF2MAX OC-16GD)",
       "chip": "GeForce RTX 5060 Ti",
       "vram_gb": 16,
-      "price_pln": 3999.0,
-      "currency": "PLN"
-    },
-    {
-      "store": "morele",
-      "url": "https://www.morele.net/karta-graficzna-gigabyte-radeon-rx-9070-xt-gaming-oc-ice-16gb-gddr6-gv-r907xgamingocice-16gd-15621538/",
-      "name": "Karta graficzna Gigabyte Radeon RX 9070 XT Gaming OC ICE 16GB GDDR6 (GV-R907XGAMINGOCICE-16GD)",
-      "chip": "Radeon RX 9070 XT",
-      "vram_gb": 16,
-      "price_pln": 5594.25,
+      "price_pln": 4318.63,
       "currency": "PLN"
     },
     {
@@ -1227,11 +1227,29 @@
     },
     {
       "store": "morele",
+      "url": "https://www.morele.net/karta-graficzna-gigabyte-aorus-geforce-rtx-5090-master-32gb-gddr7-dlss4-gv-n5090aorus-m-32gd-14485559/",
+      "name": "Karta graficzna Gigabyte AORUS GeForce RTX 5090 Master 32GB GDDR7 DLSS4 (GV-N5090AORUS M-32GD)",
+      "chip": "GeForce RTX 5090",
+      "vram_gb": 32,
+      "price_pln": 38492.76,
+      "currency": "PLN"
+    },
+    {
+      "store": "morele",
+      "url": "https://www.morele.net/karta-graficzna-gigabyte-radeon-rx-9070-xt-gaming-oc-ice-16gb-gddr6-gv-r907xgamingocice-16gd-15621538/",
+      "name": "Karta graficzna Gigabyte Radeon RX 9070 XT Gaming OC ICE 16GB GDDR6 (GV-R907XGAMINGOCICE-16GD)",
+      "chip": "Radeon RX 9070 XT",
+      "vram_gb": 16,
+      "price_pln": 5594.25,
+      "currency": "PLN"
+    },
+    {
+      "store": "morele",
       "url": "https://www.morele.net/karta-graficzna-asrock-radeon-rx-9070-xt-steel-legend-16gb-gddr6-rx9070xt-sl-16g-14732565/",
       "name": "Karta graficzna ASRock Radeon RX 9070 XT Steel Legend 16GB GDDR6 (RX9070XT SL 16G)",
       "chip": "Radeon RX 9070 XT",
       "vram_gb": 16,
-      "price_pln": 5785.99,
+      "price_pln": 5779.99,
       "currency": "PLN"
     },
     {
@@ -1254,11 +1272,20 @@
     },
     {
       "store": "morele",
+      "url": "https://www.morele.net/karta-graficzna-gigabyte-radeon-rx-9060-xt-gaming-oc-8gb-gddr6-gv-r9060xtgaming-oc-8gd-15250896/",
+      "name": "Karta graficzna Gigabyte Radeon RX 9060 XT Gaming OC 8GB GDDR6 (GV-R9060XTGAMING OC-8GD)",
+      "chip": "Radeon RX 9060 XT",
+      "vram_gb": 8,
+      "price_pln": 2894.99,
+      "currency": "PLN"
+    },
+    {
+      "store": "morele",
       "url": "https://www.morele.net/karta-graficzna-msi-geforce-rtx-5060-ti-gaming-trio-oc-white-16gb-gddr7-dlss4-14848090/",
       "name": "Karta graficzna MSI GeForce RTX 5060 Ti Gaming Trio OC White 16GB GDDR7 DLSS4",
       "chip": "GeForce RTX 5060 Ti",
       "vram_gb": 16,
-      "price_pln": 12166.58,
+      "price_pln": 12774.99,
       "currency": "PLN"
     },
     {
@@ -1267,7 +1294,7 @@
       "name": "Karta graficzna Asus ROG Astral GeForce RTX 5090 BTF OC 32GB GDDR7 DLSS4 (ROG-ASTRAL-RTX5090-O32G-BTF-GAMING)",
       "chip": "GeForce RTX 5090",
       "vram_gb": 32,
-      "price_pln": 38881.99,
+      "price_pln": 38840.99,
       "currency": "PLN"
     },
     {
@@ -1277,15 +1304,6 @@
       "chip": "GeForce RTX 5080",
       "vram_gb": 16,
       "price_pln": 10241.03,
-      "currency": "PLN"
-    },
-    {
-      "store": "morele",
-      "url": "https://www.morele.net/karta-graficzna-gigabyte-radeon-rx-9060-xt-gaming-oc-8gb-gddr6-gv-r9060xtgaming-oc-8gd-15250896/",
-      "name": "Karta graficzna Gigabyte Radeon RX 9060 XT Gaming OC 8GB GDDR6 (GV-R9060XTGAMING OC-8GD)",
-      "chip": "Radeon RX 9060 XT",
-      "vram_gb": 8,
-      "price_pln": 2779.07,
       "currency": "PLN"
     },
     {
@@ -1308,20 +1326,11 @@
     },
     {
       "store": "morele",
-      "url": "https://www.morele.net/karta-graficzna-gigabyte-geforce-rtx-5070-aero-oc-12gb-gddr7-dlss4-gv-n5070aero-oc-12gd-14485484/",
-      "name": "Karta graficzna Gigabyte GeForce RTX 5070 Aero OC 12GB GDDR7 DLSS4 (GV-N5070AERO OC-12GD)",
-      "chip": "GeForce RTX 5070",
-      "vram_gb": 12,
-      "price_pln": 5292.27,
-      "currency": "PLN"
-    },
-    {
-      "store": "morele",
       "url": "https://www.morele.net/karta-graficzna-asus-geforce-rtx-3050-oc-6gb-gddr6-rtx3050-o6g-lp-brk-13192155/",
       "name": "Karta graficzna Asus GeForce RTX 3050 OC 6GB GDDR6 (RTX3050-O6G-LP-BRK)",
       "chip": "GeForce RTX 3050",
       "vram_gb": 6,
-      "price_pln": 1530.81,
+      "price_pln": 1530.38,
       "currency": "PLN"
     },
     {
@@ -1331,24 +1340,6 @@
       "chip": "GeForce RTX 5080",
       "vram_gb": 16,
       "price_pln": 9697.95,
-      "currency": "PLN"
-    },
-    {
-      "store": "morele",
-      "url": "https://www.morele.net/karta-graficzna-asus-dual-geforce-rtx-3050-oc-v2-8gb-gddr6-dual-rtx3050-o8g-v2-12907657/",
-      "name": "Karta graficzna Asus Dual GeForce RTX 3050 OC V2 8GB GDDR6 (DUAL-RTX3050-O8G-V2)",
-      "chip": "GeForce RTX 3050",
-      "vram_gb": 8,
-      "price_pln": 1989.0,
-      "currency": "PLN"
-    },
-    {
-      "store": "morele",
-      "url": "https://www.morele.net/karta-graficzna-powercolor-radeon-rx-6800-xt-red-dragon-oc-16gb-gddr6-axrx-6800xt-16gbd6-3dhr-oc-5946212/",
-      "name": "Karta graficzna PowerColor Radeon RX 6800 XT Red Dragon OC 16GB GDDR6 (AXRX 6800XT 16GBD6-3DHR/OC)",
-      "chip": "Radeon RX 6800 XT",
-      "vram_gb": 16,
-      "price_pln": 3394.03,
       "currency": "PLN"
     },
     {
@@ -1371,20 +1362,11 @@
     },
     {
       "store": "morele",
-      "url": "https://www.morele.net/karta-graficzna-msi-geforce-rtx-5090-suprim-soc-32gb-gddr7-dlss4-14472089/",
-      "name": "Karta graficzna MSI GeForce RTX 5090 Suprim SOC 32GB GDDR7 DLSS4",
-      "chip": "GeForce RTX 5090",
-      "vram_gb": 32,
-      "price_pln": 41938.99,
-      "currency": "PLN"
-    },
-    {
-      "store": "morele",
-      "url": "https://www.morele.net/karta-graficzna-gigabyte-aorus-geforce-rtx-5070-ti-infinity-16gb-gddr7-dlss4-gv-n507taorus-if-16gd-600407051/",
-      "name": "Karta graficzna Gigabyte AORUS GeForce RTX 5070 Ti Infinity 16GB GDDR7 DLSS4 (GV-N507TAORUS IF-16GD)",
-      "chip": "GeForce RTX 5070 Ti",
-      "vram_gb": 16,
-      "price_pln": 7659.08,
+      "url": "https://www.morele.net/karta-graficzna-asus-dual-geforce-rtx-3050-oc-v2-8gb-gddr6-dual-rtx3050-o8g-v2-12907657/",
+      "name": "Karta graficzna Asus Dual GeForce RTX 3050 OC V2 8GB GDDR6 (DUAL-RTX3050-O8G-V2)",
+      "chip": "GeForce RTX 3050",
+      "vram_gb": 8,
+      "price_pln": 1989.0,
       "currency": "PLN"
     },
     {
@@ -1407,11 +1389,38 @@
     },
     {
       "store": "morele",
+      "url": "https://www.morele.net/karta-graficzna-msi-geforce-rtx-5090-suprim-soc-32gb-gddr7-dlss4-14472089/",
+      "name": "Karta graficzna MSI GeForce RTX 5090 Suprim SOC 32GB GDDR7 DLSS4",
+      "chip": "GeForce RTX 5090",
+      "vram_gb": 32,
+      "price_pln": 41938.99,
+      "currency": "PLN"
+    },
+    {
+      "store": "morele",
       "url": "https://www.morele.net/karta-graficzna-gigabyte-geforce-rtx-5060-oc-low-profile-8gb-gddr7-dlss4-gv-n5060oc-8gl-15250402/",
       "name": "Karta graficzna Gigabyte GeForce RTX 5060 OC Low Profile 8GB GDDR7 DLSS4 (GV-N5060OC-8GL)",
       "chip": "GeForce RTX 5060",
       "vram_gb": 8,
       "price_pln": 3169.74,
+      "currency": "PLN"
+    },
+    {
+      "store": "morele",
+      "url": "https://www.morele.net/karta-graficzna-gigabyte-aorus-geforce-rtx-5080-infinity-wood-16gb-gddr7-dlss4-gv-n5080aorusif-wd-16gd-600326205/",
+      "name": "Karta graficzna Gigabyte AORUS GeForce RTX 5080 Infinity Wood 16GB GDDR7 DLSS4 (GV-N5080AORUSIF WD-16GD)",
+      "chip": "GeForce RTX 5080",
+      "vram_gb": 16,
+      "price_pln": 11699.0,
+      "currency": "PLN"
+    },
+    {
+      "store": "morele",
+      "url": "https://www.morele.net/karta-graficzna-gigabyte-aorus-geforce-rtx-5080-infinity-16gb-gddr7-dlss4-gv-n5080aorus-if-16gd-600326204/",
+      "name": "Karta graficzna Gigabyte AORUS GeForce RTX 5080 Infinity 16GB GDDR7 DLSS4 (GV-N5080AORUS IF-16GD)",
+      "chip": "GeForce RTX 5080",
+      "vram_gb": 16,
+      "price_pln": 14408.83,
       "currency": "PLN"
     },
     {
@@ -1434,38 +1443,11 @@
     },
     {
       "store": "morele",
-      "url": "https://www.morele.net/karta-graficzna-gigabyte-aorus-geforce-rtx-5080-infinity-wood-16gb-gddr7-dlss4-gv-n5080aorusif-wd-16gd-600326205/",
-      "name": "Karta graficzna Gigabyte AORUS GeForce RTX 5080 Infinity Wood 16GB GDDR7 DLSS4 (GV-N5080AORUSIF WD-16GD)",
-      "chip": "GeForce RTX 5080",
-      "vram_gb": 16,
-      "price_pln": 11699.0,
-      "currency": "PLN"
-    },
-    {
-      "store": "morele",
-      "url": "https://www.morele.net/karta-graficzna-gigabyte-aorus-geforce-rtx-5080-infinity-16gb-gddr7-dlss4-gv-n5080aorus-if-16gd-600326204/",
-      "name": "Karta graficzna Gigabyte AORUS GeForce RTX 5080 Infinity 16GB GDDR7 DLSS4 (GV-N5080AORUS IF-16GD)",
-      "chip": "GeForce RTX 5080",
-      "vram_gb": 16,
-      "price_pln": 14388.23,
-      "currency": "PLN"
-    },
-    {
-      "store": "morele",
-      "url": "https://www.morele.net/karta-graficzna-asus-prime-radeon-rx-9070-oc-16gb-gddr6-prime-rx9070-o16g-14731767/",
-      "name": "Karta graficzna Asus Prime Radeon RX 9070 OC 16GB GDDR6 (PRIME-RX9070-O16G)",
-      "chip": "Radeon RX 9070",
-      "vram_gb": 16,
-      "price_pln": 5691.46,
-      "currency": "PLN"
-    },
-    {
-      "store": "morele",
       "url": "https://www.morele.net/karta-graficzna-xfx-radeon-rx-6800-xt-swft-319-core-gaming-16gb-gddr6-rx-68xtaqfd9-5949866/",
       "name": "Karta graficzna XFX Radeon RX 6800 XT SWFT 319 Core Gaming 16GB GDDR6 (RX-68XTAQFD9)",
       "chip": "Radeon RX 6800 XT",
       "vram_gb": 16,
-      "price_pln": 3508.32,
+      "price_pln": 3508.31,
       "currency": "PLN"
     },
     {
@@ -1479,11 +1461,29 @@
     },
     {
       "store": "morele",
+      "url": "https://www.morele.net/karta-graficzna-asus-prime-radeon-rx-9070-oc-16gb-gddr6-prime-rx9070-o16g-14731767/",
+      "name": "Karta graficzna Asus Prime Radeon RX 9070 OC 16GB GDDR6 (PRIME-RX9070-O16G)",
+      "chip": "Radeon RX 9070",
+      "vram_gb": 16,
+      "price_pln": 5691.46,
+      "currency": "PLN"
+    },
+    {
+      "store": "morele",
       "url": "https://www.morele.net/karta-graficzna-sapphire-radeon-rx-6700-xt-pulse-gaming-oc-12gb-gddr6-11306-05-20g-9289654/",
       "name": "Karta graficzna Sapphire Radeon RX 6700 XT Pulse Gaming OC 12GB GDDR6 (11306-05-20G)",
       "chip": "Radeon RX 6700 XT",
       "vram_gb": 12,
       "price_pln": 3199.0,
+      "currency": "PLN"
+    },
+    {
+      "store": "morele",
+      "url": "https://www.morele.net/karta-graficzna-gigabyte-geforce-rtx-5070-aero-oc-12gb-gddr7-dlss4-gv-n5070aero-oc-12gd-14485484/",
+      "name": "Karta graficzna Gigabyte GeForce RTX 5070 Aero OC 12GB GDDR7 DLSS4 (GV-N5070AERO OC-12GD)",
+      "chip": "GeForce RTX 5070",
+      "vram_gb": 12,
+      "price_pln": 5290.74,
       "currency": "PLN"
     },
     {
@@ -1497,15 +1497,6 @@
     },
     {
       "store": "morele",
-      "url": "https://www.morele.net/karta-graficzna-gigabyte-geforce-rtx-5070-ti-eagle-oc-ice-sff-16gb-gddr7-dlss4-gv-n507teagleoc-ice-16gd-14485562/",
-      "name": "Karta graficzna Gigabyte GeForce RTX 5070 Ti Eagle OC ICE SFF 16GB GDDR7 DLSS4 (GV-N507TEAGLEOC ICE-16GD)",
-      "chip": "GeForce RTX 5070 Ti",
-      "vram_gb": 16,
-      "price_pln": 8527.4,
-      "currency": "PLN"
-    },
-    {
-      "store": "morele",
       "url": "https://www.morele.net/karta-graficzna-msi-geforce-rtx-5060-ventus-2x-oc-white-8gb-gddr7-dlss4-15251514/",
       "name": "Karta graficzna MSI GeForce RTX 5060 Ventus 2X OC White 8GB GDDR7 DLSS4",
       "chip": "GeForce RTX 5060",
@@ -1515,11 +1506,20 @@
     },
     {
       "store": "morele",
-      "url": "https://www.morele.net/karta-graficzna-powercolor-reaper-radeon-rx-9060-xt-16gb-gddr6-rx9060xt-16g-a-15250932/",
-      "name": "Karta graficzna PowerColor Reaper Radeon RX 9060 XT 16GB GDDR6 (RX9060XT 16G-A)",
-      "chip": "Radeon RX 9060 XT",
+      "url": "https://www.morele.net/karta-graficzna-powercolor-radeon-rx-6800-xt-red-dragon-oc-16gb-gddr6-axrx-6800xt-16gbd6-3dhr-oc-5946212/",
+      "name": "Karta graficzna PowerColor Radeon RX 6800 XT Red Dragon OC 16GB GDDR6 (AXRX 6800XT 16GBD6-3DHR/OC)",
+      "chip": "Radeon RX 6800 XT",
       "vram_gb": 16,
-      "price_pln": 3993.6,
+      "price_pln": 3394.03,
+      "currency": "PLN"
+    },
+    {
+      "store": "morele",
+      "url": "https://www.morele.net/karta-graficzna-gigabyte-geforce-rtx-5070-ti-eagle-oc-ice-sff-16gb-gddr7-dlss4-gv-n507teagleoc-ice-16gd-14485562/",
+      "name": "Karta graficzna Gigabyte GeForce RTX 5070 Ti Eagle OC ICE SFF 16GB GDDR7 DLSS4 (GV-N507TEAGLEOC ICE-16GD)",
+      "chip": "GeForce RTX 5070 Ti",
+      "vram_gb": 16,
+      "price_pln": 8527.4,
       "currency": "PLN"
     },
     {
@@ -1542,6 +1542,33 @@
     },
     {
       "store": "morele",
+      "url": "https://www.morele.net/karta-graficzna-arktek-geforce-rtx-2060-6gb-gddr6-akn2060d6s6gh1-12778449/",
+      "name": "Karta graficzna Arktek GeForce RTX 2060 6GB GDDR6 (AKN2060D6S6GH1)",
+      "chip": "GeForce RTX 2060",
+      "vram_gb": 6,
+      "price_pln": 1416.83,
+      "currency": "PLN"
+    },
+    {
+      "store": "morele",
+      "url": "https://www.morele.net/karta-graficzna-powercolor-reaper-radeon-rx-9060-xt-16gb-gddr6-rx9060xt-16g-a-15250932/",
+      "name": "Karta graficzna PowerColor Reaper Radeon RX 9060 XT 16GB GDDR6 (RX9060XT 16G-A)",
+      "chip": "Radeon RX 9060 XT",
+      "vram_gb": 16,
+      "price_pln": 3752.05,
+      "currency": "PLN"
+    },
+    {
+      "store": "morele",
+      "url": "https://www.morele.net/karta-graficzna-gigabyte-aorus-geforce-rtx-5070-ti-infinity-16gb-gddr7-dlss4-gv-n507taorus-if-16gd-600407051/",
+      "name": "Karta graficzna Gigabyte AORUS GeForce RTX 5070 Ti Infinity 16GB GDDR7 DLSS4 (GV-N507TAORUS IF-16GD)",
+      "chip": "GeForce RTX 5070 Ti",
+      "vram_gb": 16,
+      "price_pln": 7659.07,
+      "currency": "PLN"
+    },
+    {
+      "store": "morele",
       "url": "https://www.morele.net/karta-graficzna-xfx-mercury-radeon-rx-9060-xt-oc-gaming-16gb-gddr6-rx-96tmercb9-15394212/",
       "name": "Karta graficzna XFX Mercury Radeon RX 9060 XT OC Gaming 16GB GDDR6 (RX-96TMERCB9)",
       "chip": "Radeon RX 9060 XT",
@@ -1551,20 +1578,11 @@
     },
     {
       "store": "morele",
-      "url": "https://www.morele.net/karta-graficzna-asus-prime-geforce-rtx-5060-oc-8gb-gddr7-dlss4-prime-rtx5060-o8g-15106720/",
-      "name": "Karta graficzna Asus Prime GeForce RTX 5060 OC 8GB GDDR7 DLSS4 (PRIME-RTX5060-O8G)",
-      "chip": "GeForce RTX 5060",
-      "vram_gb": 8,
-      "price_pln": 3156.39,
-      "currency": "PLN"
-    },
-    {
-      "store": "morele",
       "url": "https://www.morele.net/karta-graficzna-xfx-mercury-radeon-rx-9070-xt-oc-magnetic-air-rgb-16gb-gddr6-rx-97tmargb9-15042368/",
       "name": "Karta graficzna XFX Mercury Radeon RX 9070 XT OC Magnetic Air RGB 16GB GDDR6 (RX-97TMARGB9)",
       "chip": "Radeon RX 9070 XT",
       "vram_gb": 16,
-      "price_pln": 5446.99,
+      "price_pln": 5780.99,
       "currency": "PLN"
     },
     {
@@ -1573,7 +1591,16 @@
       "name": "Karta graficzna Gigabyte GeForce RTX 5060 Gaming OC 8GB GDDR7 DLSS4 (GV-N5060GAMING OCV2-8GD)",
       "chip": "GeForce RTX 5060",
       "vram_gb": 8,
-      "price_pln": 2995.22,
+      "price_pln": 2994.34,
+      "currency": "PLN"
+    },
+    {
+      "store": "morele",
+      "url": "https://www.morele.net/karta-graficzna-gigabyte-geforce-rtx-5060-ti-eagle-oc-16gb-gddr7-dlss4-gv-n506teagle-oc-16gd-14848069/",
+      "name": "Karta graficzna Gigabyte GeForce RTX 5060 Ti Eagle OC 16GB GDDR7 DLSS4 (GV-N506TEAGLE OC-16GD)",
+      "chip": "GeForce RTX 5060 Ti",
+      "vram_gb": 16,
+      "price_pln": 4221.42,
       "currency": "PLN"
     },
     {
@@ -1587,11 +1614,11 @@
     },
     {
       "store": "morele",
-      "url": "https://www.morele.net/karta-graficzna-gigabyte-geforce-rtx-5060-ti-eagle-oc-16gb-gddr7-dlss4-gv-n506teagle-oc-16gd-14848069/",
-      "name": "Karta graficzna Gigabyte GeForce RTX 5060 Ti Eagle OC 16GB GDDR7 DLSS4 (GV-N506TEAGLE OC-16GD)",
-      "chip": "GeForce RTX 5060 Ti",
+      "url": "https://www.morele.net/karta-graficzna-xfx-swift-radeon-rx-9070-oc-triple-fan-gaming-16gb-gddr6-rx-97swfb3b9-14739182/",
+      "name": "Karta graficzna XFX Swift Radeon RX 9070 OC Triple Fan Gaming 16GB GDDR6 (RX-97SWFB3B9)",
+      "chip": "Radeon RX 9070",
       "vram_gb": 16,
-      "price_pln": 4216.82,
+      "price_pln": 4810.99,
       "currency": "PLN"
     },
     {
@@ -1605,29 +1632,20 @@
     },
     {
       "store": "morele",
-      "url": "https://www.morele.net/karta-graficzna-xfx-swift-radeon-rx-9070-oc-triple-fan-gaming-16gb-gddr6-rx-97swfb3b9-14739182/",
-      "name": "Karta graficzna XFX Swift Radeon RX 9070 OC Triple Fan Gaming 16GB GDDR6 (RX-97SWFB3B9)",
-      "chip": "Radeon RX 9070",
-      "vram_gb": 16,
-      "price_pln": 4817.99,
+      "url": "https://www.morele.net/karta-graficzna-gigabyte-geforce-rtx-3060-gaming-oc-12g-gv-n3060gaming-oc-12gd-1-0-600564468/",
+      "name": "Karta graficzna Gigabyte GeForce RTX 3060 Gaming OC 12G (GV-N3060GAMING OC-12GD 1.0)",
+      "chip": "GeForce RTX 3060",
+      "vram_gb": 12,
+      "price_pln": 2649.99,
       "currency": "PLN"
     },
     {
       "store": "morele",
-      "url": "https://www.morele.net/karta-graficzna-gigabyte-geforce-rtx-5080-aero-oc-sff-16gb-gddr7-dlss4-gv-n5080aero-oc-16gd-14485975/",
-      "name": "Karta graficzna Gigabyte GeForce RTX 5080 Aero OC SFF 16GB GDDR7 DLSS4 (GV-N5080AERO OC-16GD)",
-      "chip": "GeForce RTX 5080",
-      "vram_gb": 16,
-      "price_pln": 10014.32,
-      "currency": "PLN"
-    },
-    {
-      "store": "morele",
-      "url": "https://www.morele.net/karta-graficzna-sapphire-nitro-radeon-rx-9070-16gb-gddr6-11349-01-20g-14732574/",
-      "name": "Karta graficzna Sapphire Nitro+ Radeon RX 9070 16GB GDDR6 (11349-01-20G)",
+      "url": "https://www.morele.net/karta-graficzna-asus-prime-radeon-rx-9070-oc-evo-16gb-gddr6-prime-rx9070-o16g-evo-15482469/",
+      "name": "Karta graficzna Asus Prime Radeon RX 9070 OC EVO 16GB GDDR6 (PRIME-RX9070-O16G-EVO)",
       "chip": "Radeon RX 9070",
       "vram_gb": 16,
-      "price_pln": 4917.99,
+      "price_pln": 5691.46,
       "currency": "PLN"
     },
     {
@@ -1641,11 +1659,20 @@
     },
     {
       "store": "morele",
-      "url": "https://www.morele.net/karta-graficzna-sapphire-pure-radeon-rx-9060-xt-16gb-gddr6-11350-02-20g-15250946/",
-      "name": "Karta graficzna Sapphire Pure Radeon RX 9060 XT 16GB GDDR6 (11350-02-20G)",
-      "chip": "Radeon RX 9060 XT",
+      "url": "https://www.morele.net/karta-graficzna-sapphire-nitro-radeon-rx-9070-16gb-gddr6-11349-01-20g-14732574/",
+      "name": "Karta graficzna Sapphire Nitro+ Radeon RX 9070 16GB GDDR6 (11349-01-20G)",
+      "chip": "Radeon RX 9070",
       "vram_gb": 16,
-      "price_pln": 3706.19,
+      "price_pln": 4907.99,
+      "currency": "PLN"
+    },
+    {
+      "store": "morele",
+      "url": "https://www.morele.net/karta-graficzna-asus-dual-geforce-rtx-5050-oc-8gb-gddr6-dlss4-dual-rtx5050-o8g-15412094/",
+      "name": "Karta graficzna Asus Dual GeForce RTX 5050 OC 8GB GDDR6 DLSS4 (DUAL-RTX5050-O8G)",
+      "chip": "GeForce RTX 5050",
+      "vram_gb": 8,
+      "price_pln": 3100.99,
       "currency": "PLN"
     },
     {
@@ -1659,20 +1686,29 @@
     },
     {
       "store": "morele",
-      "url": "https://www.morele.net/karta-graficzna-zotac-gaming-geforce-rtx-3050-twin-edge-oc-6gb-gddr6-zt-a30510h-10l-14632864/",
-      "name": "Karta graficzna Zotac Gaming GeForce RTX 3050 Twin Edge OC 6GB GDDR6 (ZT-A30510H-10L)",
-      "chip": "GeForce RTX 3050",
-      "vram_gb": 6,
-      "price_pln": 1752.99,
+      "url": "https://www.morele.net/karta-graficzna-sapphire-pure-radeon-rx-9060-xt-16gb-gddr6-11350-02-20g-15250946/",
+      "name": "Karta graficzna Sapphire Pure Radeon RX 9060 XT 16GB GDDR6 (11350-02-20G)",
+      "chip": "Radeon RX 9060 XT",
+      "vram_gb": 16,
+      "price_pln": 3706.19,
       "currency": "PLN"
     },
     {
       "store": "morele",
-      "url": "https://www.morele.net/karta-graficzna-asus-dual-geforce-rtx-5050-oc-8gb-gddr6-dlss4-dual-rtx5050-o8g-15412094/",
-      "name": "Karta graficzna Asus Dual GeForce RTX 5050 OC 8GB GDDR6 DLSS4 (DUAL-RTX5050-O8G)",
-      "chip": "GeForce RTX 5050",
-      "vram_gb": 8,
-      "price_pln": 1998.07,
+      "url": "https://www.morele.net/karta-graficzna-zotac-gaming-geforce-rtx-3050-twin-edge-oc-6gb-gddr6-zt-a30510h-10l-14632864/",
+      "name": "Karta graficzna Zotac Gaming GeForce RTX 3050 Twin Edge OC 6GB GDDR6 (ZT-A30510H-10L)",
+      "chip": "GeForce RTX 3050",
+      "vram_gb": 6,
+      "price_pln": 1750.99,
+      "currency": "PLN"
+    },
+    {
+      "store": "morele",
+      "url": "https://www.morele.net/karta-graficzna-gigabyte-geforce-rtx-5080-aero-oc-sff-16gb-gddr7-dlss4-gv-n5080aero-oc-16gd-14485975/",
+      "name": "Karta graficzna Gigabyte GeForce RTX 5080 Aero OC SFF 16GB GDDR7 DLSS4 (GV-N5080AERO OC-16GD)",
+      "chip": "GeForce RTX 5080",
+      "vram_gb": 16,
+      "price_pln": 10014.32,
       "currency": "PLN"
     },
     {
@@ -1690,16 +1726,7 @@
       "name": "Karta graficzna Gainward GeForce RTX 5080 Python III 16GB GDDR7 DLSS4 (NE75080019T2-GB2035T)",
       "chip": "GeForce RTX 5080",
       "vram_gb": 16,
-      "price_pln": 10738.3,
-      "currency": "PLN"
-    },
-    {
-      "store": "morele",
-      "url": "https://www.morele.net/karta-graficzna-gainward-geforce-rtx-3060-python-ii-oc-12gb-gddr6-ne63060u19k9-pg190v-600229190/",
-      "name": "Karta graficzna Gainward GeForce RTX 3060 Python II OC 12GB GDDR6 (NE63060U19K9-PG190V)",
-      "chip": "GeForce RTX 3060",
-      "vram_gb": 12,
-      "price_pln": 2286.32,
+      "price_pln": 10730.74,
       "currency": "PLN"
     },
     {
@@ -1708,16 +1735,7 @@
       "name": "Karta graficzna Zotac Gaming GeForce RTX 5070 Ti Solid SFF OC 16GB GDDR7 DLSS4 (ZT-B50710J3-10P)",
       "chip": "GeForce RTX 5070 Ti",
       "vram_gb": 16,
-      "price_pln": 8429.99,
-      "currency": "PLN"
-    },
-    {
-      "store": "morele",
-      "url": "https://www.morele.net/karta-graficzna-gigabyte-geforce-rtx-3060-gaming-oc-12g-gv-n3060gaming-oc-12gd-1-0-600564468/",
-      "name": "Karta graficzna Gigabyte GeForce RTX 3060 Gaming OC 12G (GV-N3060GAMING OC-12GD 1.0)",
-      "chip": "GeForce RTX 3060",
-      "vram_gb": 12,
-      "price_pln": 2734.92,
+      "price_pln": 8420.99,
       "currency": "PLN"
     },
     {
@@ -1731,11 +1749,11 @@
     },
     {
       "store": "morele",
-      "url": "https://www.morele.net/karta-graficzna-arktek-geforce-rtx-2060-6gb-gddr6-akn2060d6s6gh1-12778449/",
-      "name": "Karta graficzna Arktek GeForce RTX 2060 6GB GDDR6 (AKN2060D6S6GH1)",
-      "chip": "GeForce RTX 2060",
-      "vram_gb": 6,
-      "price_pln": 1418.83,
+      "url": "https://www.morele.net/karta-graficzna-gainward-geforce-rtx-3060-python-ii-oc-12gb-gddr6-ne63060u19k9-pg190v-600229190/",
+      "name": "Karta graficzna Gainward GeForce RTX 3060 Python II OC 12GB GDDR6 (NE63060U19K9-PG190V)",
+      "chip": "GeForce RTX 3060",
+      "vram_gb": 12,
+      "price_pln": 2286.32,
       "currency": "PLN"
     },
     {
@@ -1753,7 +1771,16 @@
       "name": "Karta graficzna PNY GeForce RTX 5070 Triple Fan Overclocked 12GB GDDR7 DLSS4 (VCG507012TFXPB1-O)",
       "chip": "GeForce RTX 5070",
       "vram_gb": 12,
-      "price_pln": 5195.99,
+      "price_pln": 5190.99,
+      "currency": "PLN"
+    },
+    {
+      "store": "morele",
+      "url": "https://www.morele.net/karta-graficzna-asus-prime-geforce-rtx-5060-oc-8gb-gddr7-dlss4-prime-rtx5060-o8g-15106720/",
+      "name": "Karta graficzna Asus Prime GeForce RTX 5060 OC 8GB GDDR7 DLSS4 (PRIME-RTX5060-O8G)",
+      "chip": "GeForce RTX 5060",
+      "vram_gb": 8,
+      "price_pln": 3156.39,
       "currency": "PLN"
     },
     {
@@ -1767,15 +1794,6 @@
     },
     {
       "store": "morele",
-      "url": "https://www.morele.net/karta-graficzna-asus-tuf-gaming-geforce-rtx-5090-oc-32gb-gddr7-dlss4-tuf-rtx5090-o32g-gaming-14730224/",
-      "name": "Karta graficzna Asus TUF Gaming GeForce RTX 5090 OC 32GB GDDR7 DLSS4 (TUF-RTX5090-O32G-GAMING)",
-      "chip": "GeForce RTX 5090",
-      "vram_gb": 32,
-      "price_pln": 40504.99,
-      "currency": "PLN"
-    },
-    {
-      "store": "morele",
       "url": "https://www.morele.net/karta-graficzna-inno3d-geforce-rtx-5070-ti-x3-16gb-gddr7-dlss4-n507t3-16d7-176068n-14702206/",
       "name": "Karta graficzna Inno3D GeForce RTX 5070 Ti X3 16GB GDDR7 DLSS4 (N507T3-16D7-176068N)",
       "chip": "GeForce RTX 5070 Ti",
@@ -1785,11 +1803,11 @@
     },
     {
       "store": "morele",
-      "url": "https://www.morele.net/karta-graficzna-gigabyte-aorus-geforce-rtx-5070-infinity-12gb-dlss4-gv-n5070aorus-if-12gd-600361567/",
-      "name": "Karta graficzna Gigabyte AORUS GeForce RTX 5070 Infinity 12GB DLSS4 (GV-N5070AORUS IF-12GD)",
-      "chip": "GeForce RTX 5070",
-      "vram_gb": 12,
-      "price_pln": 4919.49,
+      "url": "https://www.morele.net/karta-graficzna-asus-tuf-gaming-geforce-rtx-5090-oc-32gb-gddr7-dlss4-tuf-rtx5090-o32g-gaming-14730224/",
+      "name": "Karta graficzna Asus TUF Gaming GeForce RTX 5090 OC 32GB GDDR7 DLSS4 (TUF-RTX5090-O32G-GAMING)",
+      "chip": "GeForce RTX 5090",
+      "vram_gb": 32,
+      "price_pln": 40461.99,
       "currency": "PLN"
     },
     {
@@ -1803,6 +1821,24 @@
     },
     {
       "store": "morele",
+      "url": "https://www.morele.net/karta-graficzna-gigabyte-aorus-geforce-rtx-5070-infinity-12gb-dlss4-gv-n5070aorus-if-12gd-600361567/",
+      "name": "Karta graficzna Gigabyte AORUS GeForce RTX 5070 Infinity 12GB DLSS4 (GV-N5070AORUS IF-12GD)",
+      "chip": "GeForce RTX 5070",
+      "vram_gb": 12,
+      "price_pln": 5248.56,
+      "currency": "PLN"
+    },
+    {
+      "store": "morele",
+      "url": "https://www.morele.net/karta-graficzna-palit-geforce-rtx-5070-white-oc-12gb-gddr7-dlss4-ne75070u19k9-gb2050w-15487388/",
+      "name": "Karta graficzna Palit GeForce RTX 5070 White OC 12GB GDDR7 DLSS4 (NE75070U19K9-GB2050W)",
+      "chip": "GeForce RTX 5070",
+      "vram_gb": 12,
+      "price_pln": 4911.39,
+      "currency": "PLN"
+    },
+    {
+      "store": "morele",
       "url": "https://www.morele.net/karta-graficzna-arktek-geforce-rtx-3060-hyperion-v4-12gb-akn3060d6s12gh1-600170393/",
       "name": "Karta graficzna Arktek GeForce RTX 3060 Hyperion V4 12GB (AKN3060D6S12GH1)",
       "chip": "GeForce RTX 3060",
@@ -1812,20 +1848,11 @@
     },
     {
       "store": "morele",
-      "url": "https://www.morele.net/karta-graficzna-palit-geforce-rtx-5070-white-oc-12gb-gddr7-dlss4-ne75070u19k9-gb2050w-15487388/",
-      "name": "Karta graficzna Palit GeForce RTX 5070 White OC 12GB GDDR7 DLSS4 (NE75070U19K9-GB2050W)",
-      "chip": "GeForce RTX 5070",
-      "vram_gb": 12,
-      "price_pln": 4760.74,
-      "currency": "PLN"
-    },
-    {
-      "store": "morele",
       "url": "https://www.morele.net/karta-graficzna-pny-geforce-rtx-5080-triple-fan-16gb-gddr7-dlss4-vcg508016tfxpb1-15447616/",
       "name": "Karta graficzna PNY GeForce RTX 5080 Triple Fan 16GB GDDR7 DLSS4 (VCG508016TFXPB1)",
       "chip": "GeForce RTX 5080",
       "vram_gb": 16,
-      "price_pln": 10399.99,
+      "price_pln": 10384.99,
       "currency": "PLN"
     },
     {
@@ -1834,7 +1861,7 @@
       "name": "Karta graficzna XFX Quicksilver Radeon RX 9070 XT Gaming 16GB GDDR6 (RX-97TQICKB9)",
       "chip": "Radeon RX 9070 XT",
       "vram_gb": 16,
-      "price_pln": 6103.99,
+      "price_pln": 6094.99,
       "currency": "PLN"
     },
     {
@@ -1875,6 +1902,15 @@
     },
     {
       "store": "morele",
+      "url": "https://www.morele.net/karta-graficzna-palit-geforce-rtx-5060-white-oc-8gb-gddr7-dlss4-ne75060u19p1-gb2063m-15447615/",
+      "name": "Karta graficzna Palit GeForce RTX 5060 White OC 8GB GDDR7 DLSS4 (NE75060U19P1-GB2063M)",
+      "chip": "GeForce RTX 5060",
+      "vram_gb": 8,
+      "price_pln": 2746.13,
+      "currency": "PLN"
+    },
+    {
+      "store": "morele",
       "url": "https://www.morele.net/karta-graficzna-xfx-swift-radeon-rx-9060-xt-oc-white-triple-fan-gaming-16gb-gddr6-rx-96ts316w7-15250943/",
       "name": "Karta graficzna XFX Swift Radeon RX 9060 XT OC White Triple Fan Gaming 16GB GDDR6 (RX-96TS316W7)",
       "chip": "Radeon RX 9060 XT",
@@ -1884,20 +1920,11 @@
     },
     {
       "store": "morele",
-      "url": "https://www.morele.net/karta-graficzna-palit-geforce-rtx-5060-white-oc-8gb-gddr7-dlss4-ne75060u19p1-gb2063m-15447615/",
-      "name": "Karta graficzna Palit GeForce RTX 5060 White OC 8GB GDDR7 DLSS4 (NE75060U19P1-GB2063M)",
-      "chip": "GeForce RTX 5060",
-      "vram_gb": 8,
-      "price_pln": 2730.37,
-      "currency": "PLN"
-    },
-    {
-      "store": "morele",
       "url": "https://www.morele.net/karta-graficzna-inno3d-geforce-rtx-5060-ti-twin-x2-oc-8gb-gddr7-dlss4-n506t2-08d7x-193075n-14863857/",
       "name": "Karta graficzna Inno3D GeForce RTX 5060 Ti Twin X2 OC 8GB GDDR7 DLSS4 (N506T2-08D7X-193075N)",
       "chip": "GeForce RTX 5060 Ti",
       "vram_gb": 8,
-      "price_pln": 3120.99,
+      "price_pln": 3116.99,
       "currency": "PLN"
     },
     {
@@ -1924,7 +1951,16 @@
       "name": "Karta graficzna Sparkle Arc A380 Elf 6GB GDDR6 (SA380E-6G)",
       "chip": "Arc A380",
       "vram_gb": 6,
-      "price_pln": 1158.99,
+      "price_pln": 1157.99,
+      "currency": "PLN"
+    },
+    {
+      "store": "morele",
+      "url": "https://www.morele.net/karta-graficzna-biostar-geforce-rtx-2060-super-8gb-gddr6-vn2066rf82-12899443/",
+      "name": "Karta graficzna Biostar GeForce RTX 2060 SUPER 8GB GDDR6 (VN2066RF82)",
+      "chip": "GeForce RTX 2060 SUPER",
+      "vram_gb": 8,
+      "price_pln": 1728.25,
       "currency": "PLN"
     },
     {
@@ -1938,6 +1974,24 @@
     },
     {
       "store": "morele",
+      "url": "https://www.morele.net/karta-graficzna-gigabyte-geforce-rtx-5060-gaming-oc-8gb-gddr7-dlss4-gv-n5060gaming-oc-8gd-15246136/",
+      "name": "Karta graficzna Gigabyte GeForce RTX 5060 Gaming OC 8GB GDDR7 DLSS4 (GV-N5060GAMING OC-8GD)",
+      "chip": "GeForce RTX 5060",
+      "vram_gb": 8,
+      "price_pln": 2960.25,
+      "currency": "PLN"
+    },
+    {
+      "store": "morele",
+      "url": "https://www.morele.net/karta-graficzna-zotac-gaming-geforce-rtx-3050-solo-8gb-gddr6-zt-a30500r-10l-13128216/",
+      "name": "Karta graficzna Zotac Gaming GeForce RTX 3050 Solo 8GB GDDR6 (ZT-A30500R-10L)",
+      "chip": "GeForce RTX 3050",
+      "vram_gb": 8,
+      "price_pln": 1831.99,
+      "currency": "PLN"
+    },
+    {
+      "store": "morele",
       "url": "https://www.morele.net/karta-graficzna-asus-rog-astral-geforce-rtx-5090-32gb-gddr7-rog-astral-rtx5090-32g-gaming-14486830/",
       "name": "Karta graficzna Asus ROG Astral GeForce RTX 5090 32GB GDDR7 (ROG-ASTRAL-RTX5090-32G-GAMING)",
       "chip": "GeForce RTX 5090",
@@ -1947,38 +2001,11 @@
     },
     {
       "store": "morele",
-      "url": "https://www.morele.net/karta-graficzna-zotac-gaming-geforce-rtx-3050-solo-8gb-gddr6-zt-a30500r-10l-13128216/",
-      "name": "Karta graficzna Zotac Gaming GeForce RTX 3050 Solo 8GB GDDR6 (ZT-A30500R-10L)",
-      "chip": "GeForce RTX 3050",
-      "vram_gb": 8,
-      "price_pln": 1834.99,
-      "currency": "PLN"
-    },
-    {
-      "store": "morele",
-      "url": "https://www.morele.net/karta-graficzna-asus-prime-radeon-rx-9070-oc-evo-16gb-gddr6-prime-rx9070-o16g-evo-15482469/",
-      "name": "Karta graficzna Asus Prime Radeon RX 9070 OC EVO 16GB GDDR6 (PRIME-RX9070-O16G-EVO)",
-      "chip": "Radeon RX 9070",
-      "vram_gb": 16,
-      "price_pln": 5691.46,
-      "currency": "PLN"
-    },
-    {
-      "store": "morele",
-      "url": "https://www.morele.net/karta-graficzna-gigabyte-geforce-rtx-5060-gaming-oc-8gb-gddr7-dlss4-gv-n5060gaming-oc-8gd-15246136/",
-      "name": "Karta graficzna Gigabyte GeForce RTX 5060 Gaming OC 8GB GDDR7 DLSS4 (GV-N5060GAMING OC-8GD)",
-      "chip": "GeForce RTX 5060",
-      "vram_gb": 8,
-      "price_pln": 2961.12,
-      "currency": "PLN"
-    },
-    {
-      "store": "morele",
-      "url": "https://www.morele.net/karta-graficzna-inno3d-geforce-rtx-5070-twin-x2-12gb-gddr7-dlss4-n50702-12d7-195064n-14774505/",
-      "name": "Karta graficzna Inno3D GeForce RTX 5070 Twin X2 12GB GDDR7 DLSS4 (N50702-12D7-195064N)",
-      "chip": "GeForce RTX 5070",
-      "vram_gb": 12,
-      "price_pln": 4845.59,
+      "url": "https://www.morele.net/karta-graficzna-asus-proart-geforce-rtx-5090-oc-32gb-gddr7-dlss4-proart-rtx5090-o32g-600147680/",
+      "name": "Karta graficzna Asus ProArt GeForce RTX 5090 OC 32GB GDDR7 DLSS4 (PROART-RTX5090-O32G)",
+      "chip": "GeForce RTX 5090",
+      "vram_gb": 32,
+      "price_pln": 41067.9,
       "currency": "PLN"
     },
     {
@@ -1992,11 +2019,11 @@
     },
     {
       "store": "morele",
-      "url": "https://www.morele.net/karta-graficzna-sapphire-nitro-radeon-rx-9070-xt-phantomlink-16gb-gddr6-11348-08-20g-600011401/",
-      "name": "Karta graficzna Sapphire Nitro+ Radeon RX 9070 XT PhantomLink 16GB GDDR6 (11348-08-20G)",
-      "chip": "Radeon RX 9070 XT",
-      "vram_gb": 16,
-      "price_pln": 6541.44,
+      "url": "https://www.morele.net/karta-graficzna-inno3d-geforce-rtx-5070-twin-x2-12gb-gddr7-dlss4-n50702-12d7-195064n-14774505/",
+      "name": "Karta graficzna Inno3D GeForce RTX 5070 Twin X2 12GB GDDR7 DLSS4 (N50702-12D7-195064N)",
+      "chip": "GeForce RTX 5070",
+      "vram_gb": 12,
+      "price_pln": 4807.06,
       "currency": "PLN"
     },
     {
@@ -2019,11 +2046,20 @@
     },
     {
       "store": "morele",
-      "url": "https://www.morele.net/karta-graficzna-asus-proart-geforce-rtx-5090-oc-32gb-gddr7-dlss4-proart-rtx5090-o32g-600147680/",
-      "name": "Karta graficzna Asus ProArt GeForce RTX 5090 OC 32GB GDDR7 DLSS4 (PROART-RTX5090-O32G)",
+      "url": "https://www.morele.net/karta-graficzna-sapphire-nitro-radeon-rx-9070-xt-phantomlink-16gb-gddr6-11348-08-20g-600011401/",
+      "name": "Karta graficzna Sapphire Nitro+ Radeon RX 9070 XT PhantomLink 16GB GDDR6 (11348-08-20G)",
+      "chip": "Radeon RX 9070 XT",
+      "vram_gb": 16,
+      "price_pln": 6715.99,
+      "currency": "PLN"
+    },
+    {
+      "store": "morele",
+      "url": "https://www.morele.net/karta-graficzna-gigabyte-aorus-geforce-rtx-5090-master-ice-32gb-gddr7-dlss4-gv-n5090aorusm-ice-32gd-14485557/",
+      "name": "Karta graficzna Gigabyte AORUS GeForce RTX 5090 Master ICE 32GB GDDR7 DLSS4 (GV-N5090AORUSM ICE-32GD)",
       "chip": "GeForce RTX 5090",
       "vram_gb": 32,
-      "price_pln": 41067.9,
+      "price_pln": 38720.99,
       "currency": "PLN"
     },
     {
@@ -2046,20 +2082,20 @@
     },
     {
       "store": "morele",
-      "url": "https://www.morele.net/karta-graficzna-inno3d-geforce-rtx-5060-ti-twin-x2-8gb-gddr7-dlss4-n506t2-08d7-193075n-14863876/",
-      "name": "Karta graficzna Inno3D GeForce RTX 5060 Ti Twin X2 8GB GDDR7 DLSS4 (N506T2-08D7-193075N)",
-      "chip": "GeForce RTX 5060 Ti",
-      "vram_gb": 8,
-      "price_pln": 2867.7,
+      "url": "https://www.morele.net/karta-graficzna-gigabyte-radeon-rx-9070-xt-gaming-16gb-gddr6-gv-r9070xtgaming-16gd-15415451/",
+      "name": "Karta graficzna Gigabyte Radeon RX 9070 XT Gaming 16GB GDDR6 (GV-R9070XTGAMING-16GD)",
+      "chip": "Radeon RX 9070 XT",
+      "vram_gb": 16,
+      "price_pln": 6458.57,
       "currency": "PLN"
     },
     {
       "store": "morele",
-      "url": "https://www.morele.net/karta-graficzna-gigabyte-aorus-geforce-rtx-5090-master-ice-32gb-gddr7-dlss4-gv-n5090aorusm-ice-32gd-14485557/",
-      "name": "Karta graficzna Gigabyte AORUS GeForce RTX 5090 Master ICE 32GB GDDR7 DLSS4 (GV-N5090AORUSM ICE-32GD)",
-      "chip": "GeForce RTX 5090",
-      "vram_gb": 32,
-      "price_pln": 38761.99,
+      "url": "https://www.morele.net/karta-graficzna-inno3d-geforce-rtx-5060-ti-twin-x2-8gb-gddr7-dlss4-n506t2-08d7-193075n-14863876/",
+      "name": "Karta graficzna Inno3D GeForce RTX 5060 Ti Twin X2 8GB GDDR7 DLSS4 (N506T2-08D7-193075N)",
+      "chip": "GeForce RTX 5060 Ti",
+      "vram_gb": 8,
+      "price_pln": 2910.07,
       "currency": "PLN"
     },
     {
@@ -2073,20 +2109,38 @@
     },
     {
       "store": "morele",
-      "url": "https://www.morele.net/karta-graficzna-gigabyte-aorus-geforce-rtx-5090-xtreme-waterforce-32gb-gddr7-gv-n5090aorusx-w-32gd-14485483/",
-      "name": "Karta graficzna Gigabyte AORUS GeForce RTX 5090 Xtreme Waterforce 32GB GDDR7 (GV-N5090AORUSX W-32GD)",
-      "chip": "GeForce RTX 5090",
-      "vram_gb": 32,
-      "price_pln": 39778.2,
+      "url": "https://www.morele.net/karta-graficzna-msi-geforce-rtx-5080-ventus-3x-oc-16gb-gddr7-dlss4-14523944/",
+      "name": "Karta graficzna MSI GeForce RTX 5080 Ventus 3X OC 16GB GDDR7 DLSS4",
+      "chip": "GeForce RTX 5080",
+      "vram_gb": 16,
+      "price_pln": 10940.81,
       "currency": "PLN"
     },
     {
       "store": "morele",
-      "url": "https://www.morele.net/karta-graficzna-gigabyte-radeon-rx-9070-xt-gaming-16gb-gddr6-gv-r9070xtgaming-16gd-15415451/",
-      "name": "Karta graficzna Gigabyte Radeon RX 9070 XT Gaming 16GB GDDR6 (GV-R9070XTGAMING-16GD)",
-      "chip": "Radeon RX 9070 XT",
+      "url": "https://www.morele.net/karta-graficzna-gigabyte-aorus-geforce-rtx-5090-xtreme-waterforce-32gb-gddr7-gv-n5090aorusx-w-32gd-14485483/",
+      "name": "Karta graficzna Gigabyte AORUS GeForce RTX 5090 Xtreme Waterforce 32GB GDDR7 (GV-N5090AORUSX W-32GD)",
+      "chip": "GeForce RTX 5090",
+      "vram_gb": 32,
+      "price_pln": 39683.49,
+      "currency": "PLN"
+    },
+    {
+      "store": "morele",
+      "url": "https://www.morele.net/karta-graficzna-gainward-geforce-rtx-5060-ti-python-iii-16gb-gddr7-dlss4-ne7506t019t1-gb2061t-14896519/",
+      "name": "Karta graficzna Gainward GeForce RTX 5060 Ti Python III 16GB GDDR7 DLSS4 (NE7506T019T1-GB2061T)",
+      "chip": "GeForce RTX 5060 Ti",
       "vram_gb": 16,
-      "price_pln": 6458.57,
+      "price_pln": 4477.99,
+      "currency": "PLN"
+    },
+    {
+      "store": "morele",
+      "url": "https://www.morele.net/karta-graficzna-gainward-geforce-rtx-5070-ti-phoenix-s-gs-16gb-gddr7-dlss4-ne7507t019t2-gb2031k-15409503/",
+      "name": "Karta graficzna Gainward GeForce RTX 5070 Ti Phoenix-S GS 16GB GDDR7 DLSS4 (NE7507T019T2-GB2031K)",
+      "chip": "GeForce RTX 5070 Ti",
+      "vram_gb": 16,
+      "price_pln": 7968.92,
       "currency": "PLN"
     },
     {
@@ -2109,29 +2163,11 @@
     },
     {
       "store": "morele",
-      "url": "https://www.morele.net/karta-graficzna-msi-geforce-rtx-5080-ventus-3x-oc-16gb-gddr7-dlss4-14523944/",
-      "name": "Karta graficzna MSI GeForce RTX 5080 Ventus 3X OC 16GB GDDR7 DLSS4",
-      "chip": "GeForce RTX 5080",
+      "url": "https://www.morele.net/karta-graficzna-asrock-radeon-rx-9060-xt-steel-legend-oc-16gb-gddr6-rx9060xt-sl-16go-15250935/",
+      "name": "Karta graficzna ASRock Radeon RX 9060 XT Steel Legend OC 16GB GDDR6 (RX9060XT SL 16GO)",
+      "chip": "Radeon RX 9060 XT",
       "vram_gb": 16,
-      "price_pln": 11154.99,
-      "currency": "PLN"
-    },
-    {
-      "store": "morele",
-      "url": "https://www.morele.net/karta-graficzna-gainward-geforce-rtx-5070-ti-phoenix-s-gs-16gb-gddr7-dlss4-ne7507t019t2-gb2031k-15409503/",
-      "name": "Karta graficzna Gainward GeForce RTX 5070 Ti Phoenix-S GS 16GB GDDR7 DLSS4 (NE7507T019T2-GB2031K)",
-      "chip": "GeForce RTX 5070 Ti",
-      "vram_gb": 16,
-      "price_pln": 7974.17,
-      "currency": "PLN"
-    },
-    {
-      "store": "morele",
-      "url": "https://www.morele.net/karta-graficzna-gainward-geforce-rtx-5060-ti-python-iii-16gb-gddr7-dlss4-ne7506t019t1-gb2061t-14896519/",
-      "name": "Karta graficzna Gainward GeForce RTX 5060 Ti Python III 16GB GDDR7 DLSS4 (NE7506T019T1-GB2061T)",
-      "chip": "GeForce RTX 5060 Ti",
-      "vram_gb": 16,
-      "price_pln": 4483.99,
+      "price_pln": 4280.81,
       "currency": "PLN"
     },
     {
@@ -2149,7 +2185,7 @@
       "name": "Karta graficzna Palit GeForce RTX 5080 Infinity 3 OC 16GB GDDR7 DLSS4 (NE75080U19T2-GB2035S)",
       "chip": "GeForce RTX 5080",
       "vram_gb": 16,
-      "price_pln": 9683.57,
+      "price_pln": 9806.41,
       "currency": "PLN"
     },
     {
@@ -2163,33 +2199,6 @@
     },
     {
       "store": "morele",
-      "url": "https://www.morele.net/karta-graficzna-asrock-radeon-rx-9060-xt-steel-legend-oc-16gb-gddr6-rx9060xt-sl-16go-15250935/",
-      "name": "Karta graficzna ASRock Radeon RX 9060 XT Steel Legend OC 16GB GDDR6 (RX9060XT SL 16GO)",
-      "chip": "Radeon RX 9060 XT",
-      "vram_gb": 16,
-      "price_pln": 4280.81,
-      "currency": "PLN"
-    },
-    {
-      "store": "morele",
-      "url": "https://www.morele.net/karta-graficzna-xfx-quicksilver-radeon-rx-9070-xt-white-gaming-16gb-gddr6-rx-97tqickw9-14882949/",
-      "name": "Karta graficzna XFX Quicksilver Radeon RX 9070 XT White Gaming 16GB GDDR6 (RX-97TQICKW9)",
-      "chip": "Radeon RX 9070 XT",
-      "vram_gb": 16,
-      "price_pln": 6243.99,
-      "currency": "PLN"
-    },
-    {
-      "store": "morele",
-      "url": "https://www.morele.net/karta-graficzna-palit-geforce-rtx-5060-ti-white-oc-16gb-gddr7-dlss4-ne7506tu19t1-gb2061m-15493486/",
-      "name": "Karta graficzna Palit GeForce RTX 5060 Ti White OC 16GB GDDR7 DLSS4 (NE7506TU19T1-GB2061M)",
-      "chip": "GeForce RTX 5060 Ti",
-      "vram_gb": 16,
-      "price_pln": 3943.56,
-      "currency": "PLN"
-    },
-    {
-      "store": "morele",
       "url": "https://www.morele.net/karta-graficzna-asrock-radeon-rx-9070-gre-challenger-12gb-gddr6-rx9070gre-cl-12g-600749522/",
       "name": "Karta graficzna ASRock Radeon RX 9070 GRE Challenger 12GB GDDR6 (RX9070GRE CL 12G)",
       "chip": "Radeon RX 9070 GRE",
@@ -2199,20 +2208,20 @@
     },
     {
       "store": "morele",
-      "url": "https://www.morele.net/karta-graficzna-powercolor-hellhound-radeon-rx-9070-xt-16gb-gddr6-rx9070xt-16g-l-oc-white-14825821/",
-      "name": "Karta graficzna PowerColor Hellhound Radeon RX 9070 XT 16GB GDDR6 (RX9070XT 16G-L/OC/WHITE)",
+      "url": "https://www.morele.net/karta-graficzna-xfx-quicksilver-radeon-rx-9070-xt-white-gaming-16gb-gddr6-rx-97tqickw9-14882949/",
+      "name": "Karta graficzna XFX Quicksilver Radeon RX 9070 XT White Gaming 16GB GDDR6 (RX-97TQICKW9)",
       "chip": "Radeon RX 9070 XT",
       "vram_gb": 16,
-      "price_pln": 6057.99,
+      "price_pln": 6236.99,
       "currency": "PLN"
     },
     {
       "store": "morele",
-      "url": "https://www.morele.net/karta-graficzna-palit-geforce-rtx-2060-super-dual-8gb-gddr6-ne6206s018p2-1160a-5939131/",
-      "name": "Karta graficzna Palit GeForce RTX 2060 SUPER Dual 8GB GDDR6 (NE6206S018P2-1160A)",
-      "chip": "GeForce RTX 2060 SUPER",
-      "vram_gb": 8,
-      "price_pln": 3719.0,
+      "url": "https://www.morele.net/karta-graficzna-powercolor-hellhound-radeon-rx-9070-xt-16gb-gddr6-rx9070xt-16g-l-oc-white-14825821/",
+      "name": "Karta graficzna PowerColor Hellhound Radeon RX 9070 XT 16GB GDDR6 (RX9070XT 16G-L/OC/WHITE)",
+      "chip": "Radeon RX 9070 XT",
+      "vram_gb": 16,
+      "price_pln": 6048.99,
       "currency": "PLN"
     },
     {
@@ -2235,6 +2244,24 @@
     },
     {
       "store": "morele",
+      "url": "https://www.morele.net/karta-graficzna-palit-geforce-rtx-2060-super-dual-8gb-gddr6-ne6206s018p2-1160a-5939131/",
+      "name": "Karta graficzna Palit GeForce RTX 2060 SUPER Dual 8GB GDDR6 (NE6206S018P2-1160A)",
+      "chip": "GeForce RTX 2060 SUPER",
+      "vram_gb": 8,
+      "price_pln": 3719.0,
+      "currency": "PLN"
+    },
+    {
+      "store": "morele",
+      "url": "https://www.morele.net/karta-graficzna-palit-geforce-rtx-5060-ti-white-oc-16gb-gddr7-dlss4-ne7506tu19t1-gb2061m-15493486/",
+      "name": "Karta graficzna Palit GeForce RTX 5060 Ti White OC 16GB GDDR7 DLSS4 (NE7506TU19T1-GB2061M)",
+      "chip": "GeForce RTX 5060 Ti",
+      "vram_gb": 16,
+      "price_pln": 3943.56,
+      "currency": "PLN"
+    },
+    {
+      "store": "morele",
       "url": "https://www.morele.net/karta-graficzna-gigabyte-geforce-rtx-3080-turbo-10gb-gddr6x-gv-n3080turbo-10gd-5946829/",
       "name": "Karta graficzna Gigabyte GeForce RTX 3080 TURBO 10GB GDDR6X (GV-N3080TURBO-10GD)",
       "chip": "GeForce RTX 3080",
@@ -2248,25 +2275,7 @@
       "name": "Karta graficzna Palit GeForce RTX 5080 GamingPro OC V1 16GB GDDR7 DLSS4 (NE75080S19T2-GB2031Y)",
       "chip": "GeForce RTX 5080",
       "vram_gb": 16,
-      "price_pln": 10525.99,
-      "currency": "PLN"
-    },
-    {
-      "store": "morele",
-      "url": "https://www.morele.net/karta-graficzna-pny-geforce-rtx-5070-triple-fan-12gb-gddr7-dlss4-vcg507012tfxpb1-14982476/",
-      "name": "Karta graficzna PNY GeForce RTX 5070 Triple Fan 12GB GDDR7 DLSS4 (VCG507012TFXPB1)",
-      "chip": "GeForce RTX 5070",
-      "vram_gb": 12,
-      "price_pln": 4960.99,
-      "currency": "PLN"
-    },
-    {
-      "store": "morele",
-      "url": "https://www.morele.net/karta-graficzna-inno3d-geforce-rtx-3060-twin-x2-12gb-gddr6-n30602-12d6-119032ah-9289659/",
-      "name": "Karta graficzna Inno3D GeForce RTX 3060 Twin X2 12GB GDDR6 (N30602-12D6-119032AH)",
-      "chip": "GeForce RTX 3060",
-      "vram_gb": 12,
-      "price_pln": 2494.25,
+      "price_pln": 10510.99,
       "currency": "PLN"
     },
     {
@@ -2280,56 +2289,29 @@
     },
     {
       "store": "morele",
+      "url": "https://www.morele.net/karta-graficzna-pny-geforce-rtx-5070-triple-fan-12gb-gddr7-dlss4-vcg507012tfxpb1-14982476/",
+      "name": "Karta graficzna PNY GeForce RTX 5070 Triple Fan 12GB GDDR7 DLSS4 (VCG507012TFXPB1)",
+      "chip": "GeForce RTX 5070",
+      "vram_gb": 12,
+      "price_pln": 4953.99,
+      "currency": "PLN"
+    },
+    {
+      "store": "morele",
+      "url": "https://www.morele.net/karta-graficzna-inno3d-geforce-rtx-3060-twin-x2-12gb-gddr6-n30602-12d6-119032ah-9289659/",
+      "name": "Karta graficzna Inno3D GeForce RTX 3060 Twin X2 12GB GDDR6 (N30602-12D6-119032AH)",
+      "chip": "GeForce RTX 3060",
+      "vram_gb": 12,
+      "price_pln": 2491.64,
+      "currency": "PLN"
+    },
+    {
+      "store": "morele",
       "url": "https://www.morele.net/karta-graficzna-zotac-gaming-geforce-rtx-5090-solid-oc-32gb-gddr7-dlss4-zt-b50900j-10p-14486099/",
       "name": "Karta graficzna Zotac Gaming GeForce RTX 5090 SOLID OC 32GB GDDR7 DLSS4 (ZT-B50900J-10P)",
       "chip": "GeForce RTX 5090",
       "vram_gb": 32,
-      "price_pln": 38951.26,
-      "currency": "PLN"
-    },
-    {
-      "store": "morele",
-      "url": "https://www.morele.net/karta-graficzna-palit-geforce-rtx-5090-gamerock-oc-32gb-gddr7-dlss4-ne75090s19r5-gb2020g-14731805/",
-      "name": "Karta graficzna Palit GeForce RTX 5090 GameRock OC 32GB GDDR7 DLSS4 (NE75090S19R5-GB2020G)",
-      "chip": "GeForce RTX 5090",
-      "vram_gb": 32,
-      "price_pln": 39346.29,
-      "currency": "PLN"
-    },
-    {
-      "store": "morele",
-      "url": "https://www.morele.net/karta-graficzna-gigabyte-geforce-rtx-5060-ti-windforce-8gb-gddr7-dlss4-gv-n506twf2-8gd-14848077/",
-      "name": "Karta graficzna Gigabyte GeForce RTX 5060 Ti Windforce 8GB GDDR7 DLSS4 (GV-N506TWF2-8GD)",
-      "chip": "GeForce RTX 5060 Ti",
-      "vram_gb": 8,
-      "price_pln": 2995.24,
-      "currency": "PLN"
-    },
-    {
-      "store": "morele",
-      "url": "https://www.morele.net/karta-graficzna-inno3d-geforce-rtx-5090-x3-32gb-gddr7-dlss4-n50903-32d7-17593928-14520192/",
-      "name": "Karta graficzna Inno3D GeForce RTX 5090 X3 32GB GDDR7 DLSS4 (N50903-32D7-17593928)",
-      "chip": "GeForce RTX 5090",
-      "vram_gb": 32,
-      "price_pln": 40934.47,
-      "currency": "PLN"
-    },
-    {
-      "store": "morele",
-      "url": "https://www.morele.net/karta-graficzna-xfx-swift-radeon-rx-9070-oc-white-triple-fan-gaming-16gb-gddr6-rx-97swfb3w9-14739183/",
-      "name": "Karta graficzna XFX Swift Radeon RX 9070 OC White Triple Fan Gaming 16GB GDDR6 (RX-97SWFB3W9)",
-      "chip": "Radeon RX 9070",
-      "vram_gb": 16,
-      "price_pln": 4871.24,
-      "currency": "PLN"
-    },
-    {
-      "store": "morele",
-      "url": "https://www.morele.net/karta-graficzna-gainward-geforce-rtx-5090-phantom-gs-32gb-gddr7-dlss4-ne75090s19r5-gb2020p-14878559/",
-      "name": "Karta graficzna Gainward GeForce RTX 5090 Phantom GS 32GB GDDR7 DLSS4 (NE75090S19R5-GB2020P)",
-      "chip": "GeForce RTX 5090",
-      "vram_gb": 32,
-      "price_pln": 37500.0,
+      "price_pln": 38238.99,
       "currency": "PLN"
     },
     {
@@ -2338,16 +2320,7 @@
       "name": "Karta graficzna XFX Speedster QICK 319 Radeon RX 6750 XT 12GB GDDR6 (RX-675XYJFDP)",
       "chip": "Radeon RX 6750 XT",
       "vram_gb": 12,
-      "price_pln": 3165.99,
-      "currency": "PLN"
-    },
-    {
-      "store": "morele",
-      "url": "https://www.morele.net/karta-graficzna-gainward-geforce-rtx-5070-python-iii-12gb-gddr7-dlss4-ne75070019k9-gb2050t-14779521/",
-      "name": "Karta graficzna Gainward GeForce RTX 5070 Python III 12GB GDDR7 DLSS4 (NE75070019K9-GB2050T)",
-      "chip": "GeForce RTX 5070",
-      "vram_gb": 12,
-      "price_pln": 4652.94,
+      "price_pln": 3160.99,
       "currency": "PLN"
     },
     {
@@ -2361,20 +2334,56 @@
     },
     {
       "store": "morele",
-      "url": "https://www.morele.net/karta-graficzna-asus-prime-radeon-rx-9070-xt-white-oc-16gb-gddr6-prime-rx9070xt-o16g-white-15527083/",
-      "name": "Karta graficzna Asus Prime Radeon RX 9070 XT White OC 16GB GDDR6 (PRIME-RX9070XT-O16G-WHITE)",
-      "chip": "Radeon RX 9070 XT",
-      "vram_gb": 16,
-      "price_pln": 5726.86,
+      "url": "https://www.morele.net/karta-graficzna-palit-geforce-rtx-5090-gamerock-oc-32gb-gddr7-dlss4-ne75090s19r5-gb2020g-14731805/",
+      "name": "Karta graficzna Palit GeForce RTX 5090 GameRock OC 32GB GDDR7 DLSS4 (NE75090S19R5-GB2020G)",
+      "chip": "GeForce RTX 5090",
+      "vram_gb": 32,
+      "price_pln": 39346.29,
       "currency": "PLN"
     },
     {
       "store": "morele",
-      "url": "https://www.morele.net/karta-graficzna-gigabyte-aorus-geforce-rtx-5080-xtreme-waterforce-wb-16gb-gddr7-dlss4-gv-n5080aorusx-wb-16gd-14485970/",
-      "name": "Karta graficzna Gigabyte AORUS GeForce RTX 5080 Xtreme Waterforce WB 16GB GDDR7 DLSS4 (GV-N5080AORUSX WB-16GD)",
-      "chip": "GeForce RTX 5080",
+      "url": "https://www.morele.net/karta-graficzna-inno3d-geforce-rtx-5090-x3-32gb-gddr7-dlss4-n50903-32d7-17593928-14520192/",
+      "name": "Karta graficzna Inno3D GeForce RTX 5090 X3 32GB GDDR7 DLSS4 (N50903-32D7-17593928)",
+      "chip": "GeForce RTX 5090",
+      "vram_gb": 32,
+      "price_pln": 40608.83,
+      "currency": "PLN"
+    },
+    {
+      "store": "morele",
+      "url": "https://www.morele.net/karta-graficzna-gigabyte-geforce-rtx-5060-ti-windforce-8gb-gddr7-dlss4-gv-n506twf2-8gd-14848077/",
+      "name": "Karta graficzna Gigabyte GeForce RTX 5060 Ti Windforce 8GB GDDR7 DLSS4 (GV-N506TWF2-8GD)",
+      "chip": "GeForce RTX 5060 Ti",
+      "vram_gb": 8,
+      "price_pln": 2995.24,
+      "currency": "PLN"
+    },
+    {
+      "store": "morele",
+      "url": "https://www.morele.net/karta-graficzna-gainward-geforce-rtx-5090-phantom-gs-32gb-gddr7-dlss4-ne75090s19r5-gb2020p-14878559/",
+      "name": "Karta graficzna Gainward GeForce RTX 5090 Phantom GS 32GB GDDR7 DLSS4 (NE75090S19R5-GB2020P)",
+      "chip": "GeForce RTX 5090",
+      "vram_gb": 32,
+      "price_pln": 37500.0,
+      "currency": "PLN"
+    },
+    {
+      "store": "morele",
+      "url": "https://www.morele.net/karta-graficzna-xfx-swift-radeon-rx-9070-oc-white-triple-fan-gaming-16gb-gddr6-rx-97swfb3w9-14739183/",
+      "name": "Karta graficzna XFX Swift Radeon RX 9070 OC White Triple Fan Gaming 16GB GDDR6 (RX-97SWFB3W9)",
+      "chip": "Radeon RX 9070",
       "vram_gb": 16,
-      "price_pln": 13195.99,
+      "price_pln": 4871.24,
+      "currency": "PLN"
+    },
+    {
+      "store": "morele",
+      "url": "https://www.morele.net/karta-graficzna-gainward-geforce-rtx-5070-python-iii-12gb-gddr7-dlss4-ne75070019k9-gb2050t-14779521/",
+      "name": "Karta graficzna Gainward GeForce RTX 5070 Python III 12GB GDDR7 DLSS4 (NE75070019K9-GB2050T)",
+      "chip": "GeForce RTX 5070",
+      "vram_gb": 12,
+      "price_pln": 4652.94,
       "currency": "PLN"
     },
     {
@@ -2388,11 +2397,11 @@
     },
     {
       "store": "morele",
-      "url": "https://www.morele.net/karta-graficzna-palit-geforce-rtx-5090-gamerock-32gb-gddr7-dlss4-ne75090019r5-gb2020g-14744924/",
-      "name": "Karta graficzna Palit GeForce RTX 5090 GameRock 32GB GDDR7 DLSS4 (NE75090019R5-GB2020G)",
-      "chip": "GeForce RTX 5090",
-      "vram_gb": 32,
-      "price_pln": 39699.28,
+      "url": "https://www.morele.net/karta-graficzna-gigabyte-aorus-geforce-rtx-5080-xtreme-waterforce-wb-16gb-gddr7-dlss4-gv-n5080aorusx-wb-16gd-14485970/",
+      "name": "Karta graficzna Gigabyte AORUS GeForce RTX 5080 Xtreme Waterforce WB 16GB GDDR7 DLSS4 (GV-N5080AORUSX WB-16GD)",
+      "chip": "GeForce RTX 5080",
+      "vram_gb": 16,
+      "price_pln": 13195.99,
       "currency": "PLN"
     },
     {
@@ -2406,11 +2415,29 @@
     },
     {
       "store": "morele",
+      "url": "https://www.morele.net/karta-graficzna-palit-geforce-rtx-5090-gamerock-32gb-gddr7-dlss4-ne75090019r5-gb2020g-14744924/",
+      "name": "Karta graficzna Palit GeForce RTX 5090 GameRock 32GB GDDR7 DLSS4 (NE75090019R5-GB2020G)",
+      "chip": "GeForce RTX 5090",
+      "vram_gb": 32,
+      "price_pln": 39498.99,
+      "currency": "PLN"
+    },
+    {
+      "store": "morele",
+      "url": "https://www.morele.net/karta-graficzna-asus-prime-radeon-rx-9070-xt-white-oc-16gb-gddr6-prime-rx9070xt-o16g-white-15527083/",
+      "name": "Karta graficzna Asus Prime Radeon RX 9070 XT White OC 16GB GDDR6 (PRIME-RX9070XT-O16G-WHITE)",
+      "chip": "Radeon RX 9070 XT",
+      "vram_gb": 16,
+      "price_pln": 5726.86,
+      "currency": "PLN"
+    },
+    {
+      "store": "morele",
       "url": "https://www.morele.net/karta-graficzna-gainward-geforce-rtx-5060-ghost-8gb-gddr7-dlss4-ne75060019p1-gb2063b-15597095/",
       "name": "Karta graficzna Gainward GeForce RTX 5060 Ghost 8GB GDDR7 DLSS4 (NE75060019P1-GB2063B)",
       "chip": "GeForce RTX 5060",
       "vram_gb": 8,
-      "price_pln": 2958.99,
+      "price_pln": 2954.99,
       "currency": "PLN"
     },
     {
@@ -2424,20 +2451,20 @@
     },
     {
       "store": "morele",
-      "url": "https://www.morele.net/karta-graficzna-zotac-gaming-geforce-rtx-3060-twin-edge-12gb-gddr6-zt-a30600e2-10m-600518361/",
-      "name": "Karta graficzna Zotac Gaming GeForce RTX 3060 Twin Edge 12GB GDDR6 (ZT-A30600E2-10M)",
-      "chip": "GeForce RTX 3060",
-      "vram_gb": 12,
-      "price_pln": 2456.3,
-      "currency": "PLN"
-    },
-    {
-      "store": "morele",
       "url": "https://www.morele.net/karta-graficzna-inno3d-geforce-rtx-5080-x3-oc-white-16gb-gddr7-dlss4-n50803-16d7x-17605211-14483826/",
       "name": "Karta graficzna Inno3D GeForce RTX 5080 X3 OC White 16GB GDDR7 DLSS4 (N50803-16D7X-17605211)",
       "chip": "GeForce RTX 5080",
       "vram_gb": 16,
-      "price_pln": 10234.99,
+      "price_pln": 10220.99,
+      "currency": "PLN"
+    },
+    {
+      "store": "morele",
+      "url": "https://www.morele.net/karta-graficzna-zotac-gaming-geforce-rtx-3060-twin-edge-12gb-gddr6-zt-a30600e2-10m-600518361/",
+      "name": "Karta graficzna Zotac Gaming GeForce RTX 3060 Twin Edge 12GB GDDR6 (ZT-A30600E2-10M)",
+      "chip": "GeForce RTX 3060",
+      "vram_gb": 12,
+      "price_pln": 2451.29,
       "currency": "PLN"
     },
     {
@@ -2446,7 +2473,7 @@
       "name": "Karta graficzna Asus Dual GeForce RTX 3060 12GB GDDR6 (DUAL-RTX3060-12G-V2)",
       "chip": "GeForce RTX 3060",
       "vram_gb": 12,
-      "price_pln": 2294.99,
+      "price_pln": 2291.99,
       "currency": "PLN"
     },
     {
@@ -2469,24 +2496,6 @@
     },
     {
       "store": "morele",
-      "url": "https://www.morele.net/karta-graficzna-zotac-geforce-rtx-3070-ti-trinity-oc-8gb-gddr6x-zt-a30710j-10p-8679904/",
-      "name": "Karta graficzna Zotac GeForce RTX 3070 Ti Trinity OC 8GB GDDR6X (ZT-A30710J-10P)",
-      "chip": "GeForce RTX 3070 Ti",
-      "vram_gb": 8,
-      "price_pln": 4185.0,
-      "currency": "PLN"
-    },
-    {
-      "store": "morele",
-      "url": "https://www.morele.net/karta-graficzna-biostar-geforce-rtx-2060-super-8gb-gddr6-vn2066rf82-12899443/",
-      "name": "Karta graficzna Biostar GeForce RTX 2060 SUPER 8GB GDDR6 (VN2066RF82)",
-      "chip": "GeForce RTX 2060 SUPER",
-      "vram_gb": 8,
-      "price_pln": 1728.25,
-      "currency": "PLN"
-    },
-    {
-      "store": "morele",
       "url": "https://www.morele.net/karta-graficzna-zotac-gaming-geforce-rtx-5070-amp-white-12gb-gddr7-dlss4-zt-b50700fq-10p-14850698/",
       "name": "Karta graficzna Zotac Gaming GeForce RTX 5070 AMP White 12GB GDDR7 DLSS4 (ZT-B50700FQ-10P)",
       "chip": "GeForce RTX 5070",
@@ -2496,11 +2505,20 @@
     },
     {
       "store": "morele",
+      "url": "https://www.morele.net/karta-graficzna-zotac-geforce-rtx-3070-ti-trinity-oc-8gb-gddr6x-zt-a30710j-10p-8679904/",
+      "name": "Karta graficzna Zotac GeForce RTX 3070 Ti Trinity OC 8GB GDDR6X (ZT-A30710J-10P)",
+      "chip": "GeForce RTX 3070 Ti",
+      "vram_gb": 8,
+      "price_pln": 4185.0,
+      "currency": "PLN"
+    },
+    {
+      "store": "morele",
       "url": "https://www.morele.net/karta-graficzna-inno3d-geforce-rtx-5090-ichill-frostbite-32gb-gddr7-dlss4-c50903-32d7x-1759fb-14520191/",
       "name": "Karta graficzna Inno3D GeForce RTX 5090 iCHILL Frostbite 32GB GDDR7 DLSS4 (C50903-32D7X-1759FB)",
       "chip": "GeForce RTX 5090",
       "vram_gb": 32,
-      "price_pln": 36030.99,
+      "price_pln": 35992.99,
       "currency": "PLN"
     },
     {
@@ -2509,7 +2527,7 @@
       "name": "Karta graficzna Sparkle Arc A310 ECO 4GB GDDR6 (SA310C-4G)",
       "chip": "Arc A310",
       "vram_gb": 4,
-      "price_pln": 1083.99,
+      "price_pln": 1081.99,
       "currency": "PLN"
     },
     {
@@ -2518,7 +2536,7 @@
       "name": "Karta graficzna Sparkle Arc A750 ROC Luna OC 8GB GDDR6 (SA750RW-8GO)",
       "chip": "Arc A750",
       "vram_gb": 8,
-      "price_pln": 1544.99,
+      "price_pln": 1542.99,
       "currency": "PLN"
     },
     {
@@ -2527,7 +2545,7 @@
       "name": "Karta graficzna Lenovo GeForce RTX 5060 8GB GDDR7 DLSS4 (4X61U02753)",
       "chip": "GeForce RTX 5060",
       "vram_gb": 8,
-      "price_pln": 4129.99,
+      "price_pln": 4138.99,
       "currency": "PLN"
     },
     {
@@ -2545,7 +2563,7 @@
       "name": "Karta graficzna Gainward GeForce RTX 5060 Ti Ghost OC 16GB GDDR7 DLSS4 (NE7506TU19T1-GB2061B)",
       "chip": "GeForce RTX 5060 Ti",
       "vram_gb": 16,
-      "price_pln": 4580.99,
+      "price_pln": 4570.99,
       "currency": "PLN"
     },
     {
@@ -2554,7 +2572,16 @@
       "name": "Karta graficzna Zotac Gaming GeForce RTX 5090 SOLID OC White 32GB GDDR7 (ZT-B50900Q-10P)",
       "chip": "GeForce RTX 5090",
       "vram_gb": 32,
-      "price_pln": 39324.99,
+      "price_pln": 39269.99,
+      "currency": "PLN"
+    },
+    {
+      "store": "morele",
+      "url": "https://www.morele.net/karta-graficzna-gainward-geforce-rtx-5060-ti-ghost-8gb-gddr7-dlss4-ne7506t019p1-gb2062b-15000974/",
+      "name": "Karta graficzna Gainward GeForce RTX 5060 Ti Ghost 8GB GDDR7 DLSS4 (NE7506T019P1-GB2062B)",
+      "chip": "GeForce RTX 5060 Ti",
+      "vram_gb": 8,
+      "price_pln": 3118.99,
       "currency": "PLN"
     },
     {
@@ -2568,29 +2595,11 @@
     },
     {
       "store": "morele",
-      "url": "https://www.morele.net/karta-graficzna-asus-tuf-gaming-radeon-rx-9060-xt-oc-16gb-gddr6-tuf-rx9060xt-o16g-gaming-15251027/",
-      "name": "Karta graficzna Asus TUF Gaming Radeon RX 9060 XT OC 16GB GDDR6 (TUF-RX9060XT-O16G-GAMING)",
-      "chip": "Radeon RX 9060 XT",
-      "vram_gb": 16,
-      "price_pln": 4331.99,
-      "currency": "PLN"
-    },
-    {
-      "store": "morele",
       "url": "https://www.morele.net/karta-graficzna-zotac-gaming-geforce-rtx-5090-amp-extreme-infinity-32gb-gddr7-dlss4-zt-b50900b-10p-14486101/",
       "name": "Karta graficzna Zotac Gaming GeForce RTX 5090 AMP Extreme INFINITY 32GB GDDR7 DLSS4 (ZT-B50900B-10P)",
       "chip": "GeForce RTX 5090",
       "vram_gb": 32,
-      "price_pln": 38609.7,
-      "currency": "PLN"
-    },
-    {
-      "store": "morele",
-      "url": "https://www.morele.net/karta-graficzna-gainward-geforce-rtx-5060-ti-ghost-8gb-gddr7-dlss4-ne7506t019p1-gb2062b-15000974/",
-      "name": "Karta graficzna Gainward GeForce RTX 5060 Ti Ghost 8GB GDDR7 DLSS4 (NE7506T019P1-GB2062B)",
-      "chip": "GeForce RTX 5060 Ti",
-      "vram_gb": 8,
-      "price_pln": 3122.99,
+      "price_pln": 38610.99,
       "currency": "PLN"
     },
     {
@@ -2604,11 +2613,29 @@
     },
     {
       "store": "morele",
+      "url": "https://www.morele.net/karta-graficzna-inno3d-geforce-rtx-5080-ichill-frostbite-16gb-gddr7-dlss4-c50803-16d7x-1760fb-14483820/",
+      "name": "Karta graficzna Inno3D GeForce RTX 5080 iCHILL Frostbite 16GB GDDR7 DLSS4 (C50803-16D7X-1760FB)",
+      "chip": "GeForce RTX 5080",
+      "vram_gb": 16,
+      "price_pln": 10258.99,
+      "currency": "PLN"
+    },
+    {
+      "store": "morele",
+      "url": "https://www.morele.net/karta-graficzna-asus-tuf-gaming-radeon-rx-9060-xt-oc-16gb-gddr6-tuf-rx9060xt-o16g-gaming-15251027/",
+      "name": "Karta graficzna Asus TUF Gaming Radeon RX 9060 XT OC 16GB GDDR6 (TUF-RX9060XT-O16G-GAMING)",
+      "chip": "Radeon RX 9060 XT",
+      "vram_gb": 16,
+      "price_pln": 4327.99,
+      "currency": "PLN"
+    },
+    {
+      "store": "morele",
       "url": "https://www.morele.net/karta-graficzna-gainward-geforce-rtx-5060-ti-ghost-oc-8gb-gddr7-dlss4-ne7506tt19p1-gb2062b-15376100/",
       "name": "Karta graficzna Gainward GeForce RTX 5060 Ti Ghost OC 8GB GDDR7 DLSS4 (NE7506TT19P1-GB2062B)",
       "chip": "GeForce RTX 5060 Ti",
       "vram_gb": 8,
-      "price_pln": 3237.99,
+      "price_pln": 3233.99,
       "currency": "PLN"
     },
     {
@@ -2617,16 +2644,25 @@
       "name": "Karta graficzna Zotac Gaming GeForce RTX 5070 Twin Edge OC 12GB GDDR7 DLSS4 (ZT-B50700H-10P)",
       "chip": "GeForce RTX 5070",
       "vram_gb": 12,
-      "price_pln": 4789.49,
+      "price_pln": 4481.24,
       "currency": "PLN"
     },
     {
       "store": "morele",
-      "url": "https://www.morele.net/karta-graficzna-inno3d-geforce-rtx-5060-ti-x3-oc-8gb-gddr7-dlss4-n506t3-08d7x-193075l-14863856/",
-      "name": "Karta graficzna Inno3D GeForce RTX 5060 Ti X3 OC 8GB GDDR7 DLSS4 (N506T3-08D7X-193075L)",
+      "url": "https://www.morele.net/karta-graficzna-gainward-geforce-rtx-5070-python-iii-oc-12gb-gddr7-dlss4-ne75070s19k9-gb2050t-15001024/",
+      "name": "Karta graficzna Gainward GeForce RTX 5070 Python III OC 12GB GDDR7 DLSS4 (NE75070S19K9-GB2050T)",
+      "chip": "GeForce RTX 5070",
+      "vram_gb": 12,
+      "price_pln": 5042.99,
+      "currency": "PLN"
+    },
+    {
+      "store": "morele",
+      "url": "https://www.morele.net/karta-graficzna-palit-geforce-rtx-5060-ti-dual-oc-8gb-gddr7-dlss4-ne7506tt19p1-gb2062d-14848082/",
+      "name": "Karta graficzna Palit GeForce RTX 5060 Ti Dual OC 8GB GDDR7 DLSS4 (NE7506TT19P1-GB2062D)",
       "chip": "GeForce RTX 5060 Ti",
       "vram_gb": 8,
-      "price_pln": 3202.86,
+      "price_pln": 3039.99,
       "currency": "PLN"
     },
     {
@@ -2640,47 +2676,11 @@
     },
     {
       "store": "morele",
-      "url": "https://www.morele.net/karta-graficzna-inno3d-geforce-rtx-5080-ichill-frostbite-16gb-gddr7-dlss4-c50803-16d7x-1760fb-14483820/",
-      "name": "Karta graficzna Inno3D GeForce RTX 5080 iCHILL Frostbite 16GB GDDR7 DLSS4 (C50803-16D7X-1760FB)",
-      "chip": "GeForce RTX 5080",
-      "vram_gb": 16,
-      "price_pln": 10273.99,
-      "currency": "PLN"
-    },
-    {
-      "store": "morele",
-      "url": "https://www.morele.net/karta-graficzna-gainward-geforce-rtx-5070-python-iii-oc-12gb-gddr7-dlss4-ne75070s19k9-gb2050t-15001024/",
-      "name": "Karta graficzna Gainward GeForce RTX 5070 Python III OC 12GB GDDR7 DLSS4 (NE75070S19K9-GB2050T)",
-      "chip": "GeForce RTX 5070",
-      "vram_gb": 12,
-      "price_pln": 5046.46,
-      "currency": "PLN"
-    },
-    {
-      "store": "morele",
-      "url": "https://www.morele.net/karta-graficzna-palit-geforce-rtx-5060-ti-dual-oc-8gb-gddr7-dlss4-ne7506tt19p1-gb2062d-14848082/",
-      "name": "Karta graficzna Palit GeForce RTX 5060 Ti Dual OC 8GB GDDR7 DLSS4 (NE7506TT19P1-GB2062D)",
+      "url": "https://www.morele.net/karta-graficzna-inno3d-geforce-rtx-5060-ti-x3-oc-8gb-gddr7-dlss4-n506t3-08d7x-193075l-14863856/",
+      "name": "Karta graficzna Inno3D GeForce RTX 5060 Ti X3 OC 8GB GDDR7 DLSS4 (N506T3-08D7X-193075L)",
       "chip": "GeForce RTX 5060 Ti",
       "vram_gb": 8,
-      "price_pln": 3043.99,
-      "currency": "PLN"
-    },
-    {
-      "store": "morele",
-      "url": "https://www.morele.net/karta-graficzna-zotac-gaming-geforce-rtx-5070-twin-edge-oc-white-12gb-gddr7-dlss4-zt-b50700q-10p-15603704/",
-      "name": "Karta graficzna Zotac Gaming GeForce RTX 5070 Twin Edge OC White 12GB GDDR7 DLSS4 (ZT-B50700Q-10P)",
-      "chip": "GeForce RTX 5070",
-      "vram_gb": 12,
-      "price_pln": 4907.34,
-      "currency": "PLN"
-    },
-    {
-      "store": "morele",
-      "url": "https://www.morele.net/karta-graficzna-gigabyte-aorus-geforce-rtx-5090-stealth-ice-32gb-gddr7-dlss4-gv-n5090aorusst-ice-32gd-15389541/",
-      "name": "Karta graficzna Gigabyte AORUS GeForce RTX 5090 Stealth ICE 32GB GDDR7 DLSS4 (GV-N5090AORUSST ICE-32GD)",
-      "chip": "GeForce RTX 5090",
-      "vram_gb": 32,
-      "price_pln": 40379.99,
+      "price_pln": 3202.86,
       "currency": "PLN"
     },
     {
@@ -2694,11 +2694,29 @@
     },
     {
       "store": "morele",
+      "url": "https://www.morele.net/karta-graficzna-gigabyte-aorus-geforce-rtx-5090-stealth-ice-32gb-gddr7-dlss4-gv-n5090aorusst-ice-32gd-15389541/",
+      "name": "Karta graficzna Gigabyte AORUS GeForce RTX 5090 Stealth ICE 32GB GDDR7 DLSS4 (GV-N5090AORUSST ICE-32GD)",
+      "chip": "GeForce RTX 5090",
+      "vram_gb": 32,
+      "price_pln": 40379.99,
+      "currency": "PLN"
+    },
+    {
+      "store": "morele",
       "url": "https://www.morele.net/karta-graficzna-palit-geforce-rtx-5060-ti-ritona-oc-8gb-gddr7-dlss4-ne7506th19p1-b67dr-600815726/",
       "name": "Karta graficzna Palit GeForce RTX 5060 Ti RiTONA OC 8GB GDDR7 DLSS4 (NE7506TH19P1-B67DR)",
       "chip": "GeForce RTX 5060 Ti",
       "vram_gb": 8,
-      "price_pln": 3018.34,
+      "price_pln": 3039.99,
+      "currency": "PLN"
+    },
+    {
+      "store": "morele",
+      "url": "https://www.morele.net/karta-graficzna-zotac-gaming-geforce-rtx-5070-twin-edge-oc-white-12gb-gddr7-dlss4-zt-b50700q-10p-15603704/",
+      "name": "Karta graficzna Zotac Gaming GeForce RTX 5070 Twin Edge OC White 12GB GDDR7 DLSS4 (ZT-B50700Q-10P)",
+      "chip": "GeForce RTX 5070",
+      "vram_gb": 12,
+      "price_pln": 4907.34,
       "currency": "PLN"
     },
     {
@@ -2712,11 +2730,20 @@
     },
     {
       "store": "morele",
+      "url": "https://www.morele.net/karta-graficzna-zotac-gaming-geforce-rtx-5060-ti-twin-edge-oc-white-16gb-gddr7-dlss4-zt-b50620q-10m-15479667/",
+      "name": "Karta graficzna Zotac Gaming GeForce RTX 5060 Ti Twin Edge OC White 16GB GDDR7 DLSS4 (ZT-B50620Q-10M)",
+      "chip": "GeForce RTX 5060 Ti",
+      "vram_gb": 16,
+      "price_pln": 4344.81,
+      "currency": "PLN"
+    },
+    {
+      "store": "morele",
       "url": "https://www.morele.net/karta-graficzna-inno3d-geforce-rtx-5080-ichill-x3-v2-16gb-gddr7-dlss4-c50803-16d7x-176069r-15623709/",
       "name": "Karta graficzna Inno3D GeForce RTX 5080 iCHILL X3 V2 16GB GDDR7 DLSS4 (C50803-16D7X-176069R)",
       "chip": "GeForce RTX 5080",
       "vram_gb": 16,
-      "price_pln": 10337.99,
+      "price_pln": 10322.99,
       "currency": "PLN"
     },
     {
@@ -2730,24 +2757,6 @@
     },
     {
       "store": "morele",
-      "url": "https://www.morele.net/karta-graficzna-inno3d-geforce-rtx-5060-ti-twin-x2-16gb-gddr7-dlss4-n506t2-16d7-191073n-14854444/",
-      "name": "Karta graficzna Inno3D GeForce RTX 5060 Ti Twin X2 16GB GDDR7 DLSS4 (N506T2-16D7-191073N)",
-      "chip": "GeForce RTX 5060 Ti",
-      "vram_gb": 16,
-      "price_pln": 4352.9,
-      "currency": "PLN"
-    },
-    {
-      "store": "morele",
-      "url": "https://www.morele.net/karta-graficzna-zotac-gaming-geforce-rtx-5060-ti-twin-edge-oc-white-16gb-gddr7-dlss4-zt-b50620q-10m-15479667/",
-      "name": "Karta graficzna Zotac Gaming GeForce RTX 5060 Ti Twin Edge OC White 16GB GDDR7 DLSS4 (ZT-B50620Q-10M)",
-      "chip": "GeForce RTX 5060 Ti",
-      "vram_gb": 16,
-      "price_pln": 4344.81,
-      "currency": "PLN"
-    },
-    {
-      "store": "morele",
       "url": "https://www.morele.net/karta-graficzna-inno3d-geforce-rtx-5070-ti-x3-oc-16gb-gddr7-dlss4-n507t3-16d7x-176068n-14702205/",
       "name": "Karta graficzna Inno3D GeForce RTX 5070 Ti X3 OC 16GB GDDR7 DLSS4 (N507T3-16D7X-176068N)",
       "chip": "GeForce RTX 5070 Ti",
@@ -2757,11 +2766,11 @@
     },
     {
       "store": "morele",
-      "url": "https://www.morele.net/karta-graficzna-gainward-geforce-rtx-5090-overclocked-32gb-gddr7-dlss4-ne75090019r5-gb2020p-15065059/",
-      "name": "Karta graficzna Gainward GeForce RTX 5090 Overclocked 32GB GDDR7 DLSS4 (NE75090019R5-GB2020P)",
-      "chip": "GeForce RTX 5090",
-      "vram_gb": 32,
-      "price_pln": 38102.99,
+      "url": "https://www.morele.net/karta-graficzna-inno3d-geforce-rtx-5060-ti-twin-x2-16gb-gddr7-dlss4-n506t2-16d7-191073n-14854444/",
+      "name": "Karta graficzna Inno3D GeForce RTX 5060 Ti Twin X2 16GB GDDR7 DLSS4 (N506T2-16D7-191073N)",
+      "chip": "GeForce RTX 5060 Ti",
+      "vram_gb": 16,
+      "price_pln": 4352.9,
       "currency": "PLN"
     },
     {
@@ -2770,7 +2779,16 @@
       "name": "Karta graficzna Inno3D GeForce RTX 5070 Ti X3 OC White 16GB GDDR7 DLSS4 (N507T3-16D7X-176068W)",
       "chip": "GeForce RTX 5070 Ti",
       "vram_gb": 16,
-      "price_pln": 7500.54,
+      "price_pln": 7494.99,
+      "currency": "PLN"
+    },
+    {
+      "store": "morele",
+      "url": "https://www.morele.net/karta-graficzna-gainward-geforce-rtx-5090-overclocked-32gb-gddr7-dlss4-ne75090019r5-gb2020p-15065059/",
+      "name": "Karta graficzna Gainward GeForce RTX 5090 Overclocked 32GB GDDR7 DLSS4 (NE75090019R5-GB2020P)",
+      "chip": "GeForce RTX 5090",
+      "vram_gb": 32,
+      "price_pln": 38062.99,
       "currency": "PLN"
     },
     {
@@ -2784,11 +2802,11 @@
     },
     {
       "store": "morele",
-      "url": "https://www.morele.net/karta-graficzna-sparkle-arc-a310-omni-view-4gb-gddr6-1a1-s00424000g-14483430/",
-      "name": "Karta graficzna Sparkle Arc A310 OMNI View 4GB GDDR6 (1A1-S00424000G)",
-      "chip": "Arc A310",
-      "vram_gb": 4,
-      "price_pln": 1138.99,
+      "url": "https://www.morele.net/karta-graficzna-gainward-geforce-rtx-5080-python-iii-oc-16gb-gddr7-dlss4-ne75080u19t2-gb2035t-600862837/",
+      "name": "Karta graficzna Gainward GeForce RTX 5080 Python III OC 16GB GDDR7 DLSS4 (NE75080U19T2-GB2035T)",
+      "chip": "GeForce RTX 5080",
+      "vram_gb": 16,
+      "price_pln": 11186.54,
       "currency": "PLN"
     },
     {
@@ -2802,11 +2820,11 @@
     },
     {
       "store": "morele",
-      "url": "https://www.morele.net/karta-graficzna-inno3d-geforce-rtx-5060-ti-x3-oc-16gb-gddr7-dlss4-n506t3-16d7x-191073l-14863862/",
-      "name": "Karta graficzna Inno3D GeForce RTX 5060 Ti X3 OC 16GB GDDR7 DLSS4 (N506T3-16D7X-191073L)",
-      "chip": "GeForce RTX 5060 Ti",
-      "vram_gb": 16,
-      "price_pln": 4560.99,
+      "url": "https://www.morele.net/karta-graficzna-sparkle-arc-a310-omni-view-4gb-gddr6-1a1-s00424000g-14483430/",
+      "name": "Karta graficzna Sparkle Arc A310 OMNI View 4GB GDDR6 (1A1-S00424000G)",
+      "chip": "Arc A310",
+      "vram_gb": 4,
+      "price_pln": 1136.99,
       "currency": "PLN"
     },
     {
@@ -2815,7 +2833,16 @@
       "name": "Karta graficzna Inno3D GeForce RTX 3050 Twin X2 V2 6GB GDDR6 (N30502-06D6-1880VA60)",
       "chip": "GeForce RTX 3050",
       "vram_gb": 6,
-      "price_pln": 1612.99,
+      "price_pln": 1608.99,
+      "currency": "PLN"
+    },
+    {
+      "store": "morele",
+      "url": "https://www.morele.net/karta-graficzna-inno3d-geforce-rtx-5060-ti-x3-oc-16gb-gddr7-dlss4-n506t3-16d7x-191073l-14863862/",
+      "name": "Karta graficzna Inno3D GeForce RTX 5060 Ti X3 OC 16GB GDDR7 DLSS4 (N506T3-16D7X-191073L)",
+      "chip": "GeForce RTX 5060 Ti",
+      "vram_gb": 16,
+      "price_pln": 4555.99,
       "currency": "PLN"
     },
     {
@@ -2833,7 +2860,7 @@
       "name": "Karta graficzna Inno3D GeForce RTX 5090 iCHILL Frostbite Pro 32GB GDDR7 DLSS4 (C50903-32D7X-1759FBP)",
       "chip": "GeForce RTX 5090",
       "vram_gb": 32,
-      "price_pln": 38922.05,
+      "price_pln": 38871.12,
       "currency": "PLN"
     },
     {
@@ -2842,16 +2869,25 @@
       "name": "Karta graficzna Biostar Radeon RX 7600 8GB GDDR6 (VA76S6RM81)",
       "chip": "Radeon RX 7600",
       "vram_gb": 8,
-      "price_pln": 2230.54,
+      "price_pln": 2162.73,
       "currency": "PLN"
     },
     {
       "store": "morele",
-      "url": "https://www.morele.net/karta-graficzna-gainward-geforce-rtx-5080-python-iii-oc-16gb-gddr7-dlss4-ne75080u19t2-gb2035t-600862837/",
-      "name": "Karta graficzna Gainward GeForce RTX 5080 Python III OC 16GB GDDR7 DLSS4 (NE75080U19T2-GB2035T)",
-      "chip": "GeForce RTX 5080",
-      "vram_gb": 16,
-      "price_pln": 11194.05,
+      "url": "https://www.morele.net/karta-graficzna-msi-geforce-rtx-5060-ti-ventus-2x-oc-plus-8gb-gddr7-dlss4-msi-forge-gk320-red-switch-8467092/",
+      "name": "Karta graficzna MSI GeForce RTX 5060 Ti Ventus 2X OC Plus 8GB GDDR7 DLSS4+ MSI Forge GK320 Red switch",
+      "chip": "GeForce RTX 5060 Ti",
+      "vram_gb": 8,
+      "price_pln": 2967.0,
+      "currency": "PLN"
+    },
+    {
+      "store": "morele",
+      "url": "https://www.morele.net/karta-graficzna-palit-geforce-rtx-3050-stormx-6gb-gddr6-ne63050018je-1070f-13173059/",
+      "name": "Karta graficzna Palit GeForce RTX 3050 StormX 6GB GDDR6 (NE63050018JE-1070F)",
+      "chip": "GeForce RTX 3050",
+      "vram_gb": 6,
+      "price_pln": 1729.29,
       "currency": "PLN"
     },
     {
@@ -2869,34 +2905,7 @@
       "name": "Karta graficzna Zotac Gaming GeForce RTX 5090 ArcticStorm AIO 32GB GDDR7 (ZT-B50900K-30P)",
       "chip": "GeForce RTX 5090",
       "vram_gb": 32,
-      "price_pln": 40226.99,
-      "currency": "PLN"
-    },
-    {
-      "store": "morele",
-      "url": "https://www.morele.net/karta-graficzna-inno3d-geforce-rtx-5060-ti-twin-x2-oc-16gb-gddr7-dlss4-n506t2-16d7x-191073n-14863859/",
-      "name": "Karta graficzna Inno3D GeForce RTX 5060 Ti Twin X2 OC 16GB GDDR7 DLSS4 (N506T2-16D7X-191073N)",
-      "chip": "GeForce RTX 5060 Ti",
-      "vram_gb": 16,
-      "price_pln": 4276.91,
-      "currency": "PLN"
-    },
-    {
-      "store": "morele",
-      "url": "https://www.morele.net/karta-graficzna-msi-geforce-rtx-5060-ti-ventus-2x-oc-plus-8gb-gddr7-dlss4-msi-forge-gk320-red-switch-8467092/",
-      "name": "Karta graficzna MSI GeForce RTX 5060 Ti Ventus 2X OC Plus 8GB GDDR7 DLSS4+ MSI Forge GK320 Red switch",
-      "chip": "GeForce RTX 5060 Ti",
-      "vram_gb": 8,
-      "price_pln": 2965.0,
-      "currency": "PLN"
-    },
-    {
-      "store": "morele",
-      "url": "https://www.morele.net/karta-graficzna-palit-geforce-rtx-3050-stormx-6gb-gddr6-ne63050018je-1070f-13173059/",
-      "name": "Karta graficzna Palit GeForce RTX 3050 StormX 6GB GDDR6 (NE63050018JE-1070F)",
-      "chip": "GeForce RTX 3050",
-      "vram_gb": 6,
-      "price_pln": 1729.29,
+      "price_pln": 40169.99,
       "currency": "PLN"
     },
     {
@@ -2905,7 +2914,25 @@
       "name": "Karta graficzna Gainward GeForce RTX 5080 Phoenix GS V1 16GB GDDR7 DLSS4 (NE75080S19T2-GB2031C)",
       "chip": "GeForce RTX 5080",
       "vram_gb": 16,
-      "price_pln": 10399.99,
+      "price_pln": 10384.99,
+      "currency": "PLN"
+    },
+    {
+      "store": "morele",
+      "url": "https://www.morele.net/karta-graficzna-inno3d-geforce-rtx-5060-ti-twin-x2-oc-16gb-gddr7-dlss4-n506t2-16d7x-191073n-14863859/",
+      "name": "Karta graficzna Inno3D GeForce RTX 5060 Ti Twin X2 OC 16GB GDDR7 DLSS4 (N506T2-16D7X-191073N)",
+      "chip": "GeForce RTX 5060 Ti",
+      "vram_gb": 16,
+      "price_pln": 4242.89,
+      "currency": "PLN"
+    },
+    {
+      "store": "morele",
+      "url": "https://www.morele.net/karta-graficzna-lenovo-geforce-rtx-5070-12gb-gddr7-dlss4-4x61u02754-15648605/",
+      "name": "Karta graficzna Lenovo GeForce RTX 5070 12GB GDDR7 DLSS4 (4X61U02754)",
+      "chip": "GeForce RTX 5070",
+      "vram_gb": 12,
+      "price_pln": 6693.99,
       "currency": "PLN"
     },
     {
@@ -2919,11 +2946,11 @@
     },
     {
       "store": "morele",
-      "url": "https://www.morele.net/karta-graficzna-lenovo-geforce-rtx-5070-12gb-gddr7-dlss4-4x61u02754-15648605/",
-      "name": "Karta graficzna Lenovo GeForce RTX 5070 12GB GDDR7 DLSS4 (4X61U02754)",
-      "chip": "GeForce RTX 5070",
-      "vram_gb": 12,
-      "price_pln": 6702.99,
+      "url": "https://www.morele.net/karta-graficzna-asus-xg-core-radeon-rx-9060-xt-lp-16gb-gddr6-90yv0pt0-m0na00-600919590/",
+      "name": "Karta graficzna Asus XG Core Radeon RX 9060 XT LP 16GB GDDR6 (90YV0PT0-M0NA00)",
+      "chip": "Radeon RX 9060 XT",
+      "vram_gb": 16,
+      "price_pln": 5658.22,
       "currency": "PLN"
     },
     {
@@ -2933,6 +2960,15 @@
       "chip": "GeForce RTX 5090",
       "vram_gb": 32,
       "price_pln": 42802.92,
+      "currency": "PLN"
+    },
+    {
+      "store": "morele",
+      "url": "https://www.morele.net/karta-graficzna-pny-geforce-rtx-3060-oc-dual-fan-12gb-gddr6-vcg306012dfsxpb1-600914155/",
+      "name": "Karta graficzna PNY GeForce RTX 3060 OC Dual Fan 12GB GDDR6 (VCG306012DFSXPB1)",
+      "chip": "GeForce RTX 3060",
+      "vram_gb": 12,
+      "price_pln": 2299.0,
       "currency": "PLN"
     },
     {
@@ -2950,7 +2986,7 @@
       "name": "Karta graficzna Inno3D GeForce RTX 5060 Twin X2 V2 8GB GDDR7 DLSS4 (N50602-08D7-198072N)",
       "chip": "GeForce RTX 5060",
       "vram_gb": 8,
-      "price_pln": 3004.19,
+      "price_pln": 2721.86,
       "currency": "PLN"
     },
     {
@@ -2964,11 +3000,11 @@
     },
     {
       "store": "morele",
-      "url": "https://www.morele.net/karta-graficzna-asus-xg-core-radeon-rx-9060-xt-lp-16gb-gddr6-90yv0pt0-m0na00-600919590/",
-      "name": "Karta graficzna Asus XG Core Radeon RX 9060 XT LP 16GB GDDR6 (90YV0PT0-M0NA00)",
-      "chip": "Radeon RX 9060 XT",
-      "vram_gb": 16,
-      "price_pln": 5658.22,
+      "url": "https://www.morele.net/karta-graficzna-gainward-geforce-rtx-5060-ghost-oc-8gb-gddr7-dlss4-ne75060s19p1-gb2063b-15238619/",
+      "name": "Karta graficzna Gainward GeForce RTX 5060 Ghost OC 8GB GDDR7 DLSS4 (NE75060S19P1-GB2063B)",
+      "chip": "GeForce RTX 5060",
+      "vram_gb": 8,
+      "price_pln": 2823.67,
       "currency": "PLN"
     },
     {
@@ -2982,11 +3018,11 @@
     },
     {
       "store": "morele",
-      "url": "https://www.morele.net/karta-graficzna-gainward-geforce-rtx-5060-ghost-oc-8gb-gddr7-dlss4-ne75060s19p1-gb2063b-15238619/",
-      "name": "Karta graficzna Gainward GeForce RTX 5060 Ghost OC 8GB GDDR7 DLSS4 (NE75060S19P1-GB2063B)",
-      "chip": "GeForce RTX 5060",
-      "vram_gb": 8,
-      "price_pln": 2823.67,
+      "url": "https://www.morele.net/karta-graficzna-inno3d-geforce-rtx-5090-x3-oc-32gb-gddr7-dlss4-vgain3nvd0123-600888109/",
+      "name": "Karta graficzna Inno3D GeForce RTX 5090 X3 OC 32GB GDDR7 DLSS4 (VGAIN3NVD0123)",
+      "chip": "GeForce RTX 5090",
+      "vram_gb": 32,
+      "price_pln": 39713.99,
       "currency": "PLN"
     },
     {
@@ -2995,34 +3031,7 @@
       "name": "Karta graficzna Inno3D GeForce RTX 5060 Twin X2 OC White 8GB GDDR7 DLSS4 (N50602-08D7X-195070W)",
       "chip": "GeForce RTX 5060",
       "vram_gb": 8,
-      "price_pln": 3026.99,
-      "currency": "PLN"
-    },
-    {
-      "store": "morele",
-      "url": "https://www.morele.net/karta-graficzna-pny-geforce-rtx-3060-oc-dual-fan-12gb-gddr6-vcg306012dfsxpb1-600914155/",
-      "name": "Karta graficzna PNY GeForce RTX 3060 OC Dual Fan 12GB GDDR6 (VCG306012DFSXPB1)",
-      "chip": "GeForce RTX 3060",
-      "vram_gb": 12,
-      "price_pln": 2299.0,
-      "currency": "PLN"
-    },
-    {
-      "store": "morele",
-      "url": "https://www.morele.net/karta-graficzna-inno3d-geforce-rtx-5090-x3-oc-32gb-gddr7-dlss4-vgain3nvd0123-600888109/",
-      "name": "Karta graficzna Inno3D GeForce RTX 5090 X3 OC 32GB GDDR7 DLSS4 (VGAIN3NVD0123)",
-      "chip": "GeForce RTX 5090",
-      "vram_gb": 32,
-      "price_pln": 39755.99,
-      "currency": "PLN"
-    },
-    {
-      "store": "morele",
-      "url": "https://www.morele.net/karta-graficzna-inno3d-geforce-rtx-5060-ti-twin-x2-oc-white-16gb-gddr7-dlss4-n506t2-16d7x-191073w-14863866/",
-      "name": "Karta graficzna Inno3D GeForce RTX 5060 Ti Twin X2 OC White 16GB GDDR7 DLSS4 (N506T2-16D7X-191073W)",
-      "chip": "GeForce RTX 5060 Ti",
-      "vram_gb": 16,
-      "price_pln": 4567.58,
+      "price_pln": 3022.99,
       "currency": "PLN"
     },
     {
@@ -3031,7 +3040,16 @@
       "name": "Karta graficzna Inno3D GeForce RTX 5070 iCHILL X3 12GB GDDR7 DLSS4 (C50703-12D7X-195065H)",
       "chip": "GeForce RTX 5070",
       "vram_gb": 12,
-      "price_pln": 4981.99,
+      "price_pln": 4974.99,
+      "currency": "PLN"
+    },
+    {
+      "store": "morele",
+      "url": "https://www.morele.net/karta-graficzna-inno3d-geforce-rtx-5060-ti-twin-x2-oc-white-16gb-gddr7-dlss4-n506t2-16d7x-191073w-14863866/",
+      "name": "Karta graficzna Inno3D GeForce RTX 5060 Ti Twin X2 OC White 16GB GDDR7 DLSS4 (N506T2-16D7X-191073W)",
+      "chip": "GeForce RTX 5060 Ti",
+      "vram_gb": 16,
+      "price_pln": 4574.84,
       "currency": "PLN"
     },
     {
@@ -3045,20 +3063,20 @@
     },
     {
       "store": "morele",
-      "url": "https://www.morele.net/karta-graficzna-gainward-geforce-rtx-3060-pegasus-12gb-gddr6-471056224-2454-5946785/",
-      "name": "Karta graficzna Gainward GeForce RTX 3060 Pegasus 12GB GDDR6 (471056224-2454)",
-      "chip": "GeForce RTX 3060",
-      "vram_gb": 12,
-      "price_pln": 2618.19,
-      "currency": "PLN"
-    },
-    {
-      "store": "morele",
       "url": "https://www.morele.net/karta-graficzna-zotac-gaming-geforce-rtx-5060-ti-amp-16gb-gddr7-dlss4-zt-b50620f-10m-14863860/",
       "name": "Karta graficzna Zotac Gaming GeForce RTX 5060 Ti AMP 16GB GDDR7 DLSS4 (ZT-B50620F-10M)",
       "chip": "GeForce RTX 5060 Ti",
       "vram_gb": 16,
       "price_pln": 4204.38,
+      "currency": "PLN"
+    },
+    {
+      "store": "morele",
+      "url": "https://www.morele.net/karta-graficzna-gainward-geforce-rtx-3060-pegasus-12gb-gddr6-471056224-2454-5946785/",
+      "name": "Karta graficzna Gainward GeForce RTX 3060 Pegasus 12GB GDDR6 (471056224-2454)",
+      "chip": "GeForce RTX 3060",
+      "vram_gb": 12,
+      "price_pln": 2618.19,
       "currency": "PLN"
     },
     {
@@ -3072,20 +3090,11 @@
     },
     {
       "store": "morele",
-      "url": "https://www.morele.net/karta-graficzna-inno3d-geforce-rtx-4060-twin-x2-8gb-gddr6-n40602-08d6-173051n-outlet-600344675/",
-      "name": "Karta graficzna Inno3D GeForce RTX 4060 Twin X2 8GB GDDR6 (N40602-08D6-173051N) [outlet]",
-      "chip": "GeForce RTX 4060",
-      "vram_gb": 8,
-      "price_pln": 1999.0,
-      "currency": "PLN"
-    },
-    {
-      "store": "morele",
       "url": "https://www.morele.net/karta-graficzna-inno3d-geforce-rtx-5060-ti-pro-16gb-n506t1-16d7-19911626-600749338/",
       "name": "Karta graficzna Inno3D GeForce RTX 5060 Ti PRO 16GB (N506T1-16D7-19911626)",
       "chip": "GeForce RTX 5060 Ti",
       "vram_gb": 16,
-      "price_pln": 4541.06,
+      "price_pln": 4504.93,
       "currency": "PLN"
     },
     {
@@ -3327,11 +3336,11 @@
     },
     {
       "store": "sferis",
-      "url": "https://www.sferis.pl/karta-graficzna-gigabyte-geforce-rtx-5060-ti-eagle-max-oc-16gb-gv-n506teaglemax-oc-16gd-i654086",
-      "name": "Karta graficzna Gigabyte GeForce RTX 5060 Ti EAGLE MAX OC 16GB (GV-N506TEAGLEMAX OC-16GD)",
-      "chip": "GeForce RTX 5060 Ti",
-      "vram_gb": 16,
-      "price_pln": 4227.9,
+      "url": "https://www.sferis.pl/karta-graficzna-gigabyte-geforce-rtx-5060-eagle-oc-ice-8gb-gv-n5060eagleoc-ice-8gd-i583088",
+      "name": "Karta graficzna Gigabyte GeForce RTX 5060 EAGLE OC ICE 8GB (GV-N5060EAGLEOC ICE-8GD)",
+      "chip": "GeForce RTX 5060",
+      "vram_gb": 8,
+      "price_pln": 2651.9,
       "currency": "PLN",
       "in_stock": true,
       "is_outlet": false
